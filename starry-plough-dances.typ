@@ -171,7 +171,7 @@ each has its strength.
 
 I have notated these dances in about 5 waves. I have changed most dances to the
 5th wave. Still, 3 of the previous waves are apparent, and I just may leave them
-be because it takes as long to rewrite them as to write diem, and that is about
+be because it takes as long to rewrite them as to write them, and that is about
 4 hours per dance.
 
 = A brief history of the Monday night session at the Starry Plough
@@ -367,11 +367,11 @@ You do again the indicated number of bars but with the differences noted.
 / Second corners:
   1. In an 8-hand square set like the Berkeley set, the second corners are the
     side men with their corners, the head ladies.
-  2. In a longways dance like the Haymaker Jig, the second corners are the head
-    lady and the last man.
+  2. In a longways dance like the Haymaker's Jig, the second corners are the
+    head lady and the last man.
 / Set: The group of people dancing together, e.g., the four people in the 4-Hand
   Reel, the eight people in the 8-Hand Jig, the line of men and the line of
-  women facing each other in the Haymaker Jig.
+  women facing each other in the Haymaker's Jig.
 
 == The formations of the dances
 
@@ -420,7 +420,7 @@ Here is a list of figures I like to teach beginners:
 - Circle (Ring).
 - Forward & Back (Advance & Retire).
 - Turn corner (or opposite) by Left and partner by Right. (4 bars each).
-- Link Arms: Right to comer, Left to partner. (2 bars each).
+- Link Arms: Right to corner, Left to partner. (2 bars each).
 - Grand Chain: Emphasize 2 bars per hand.
 
 === In sets of 4 dancers
@@ -480,9 +480,9 @@ go fore and aft.
 === Phase 3
 
 Teach 7s in place. Teach them to do 7s continuously from one foot to the other.
-While doing still doing 7s, change it to 5s! Then change it to 3s. When the 3s
-fall apart, stop. Start phase 3 over. Repeat until they can do 3s. Start slowly
-and build speed.
+While still doing 7s, change it to 5s! Then change it to 3s. When the 3s fall
+apart, stop. Start phase 3 over. Repeat until they can do 3s. Start slowly and
+build speed.
 
 === Phase 4
 
@@ -761,7 +761,7 @@ Here is how we count the sets at the Starry Plough:
     chain back to place.
 
   / 16: *#figure-def[Rights & Lefts for 6]:* Stepping: 3s. Trio face trio.
-    Collected by Patrick Morris
+    Collected by Patrick Morris.
     / 2: Middles face to their Right and change places with that person by the
       Right hand.\
       Meanwhile the end people left out change places on the diagonal by the
@@ -1018,7 +1018,7 @@ dancers.
 - *Angle-Saxon Hey.* (Not on the corners!)
 - *Telescope.*
 - *Irish Square.*
-- *Men Go Back-to-Back.* Followed by an *Around the House.*
+- *Men Go Back to Back.* Followed by an *Around the House.*
 - *Celtic Cross.*
 
 == Figures for 8-hands
@@ -1114,10 +1114,10 @@ Longways progressive for as many as will, couple facing couple up & down the
 hall.\
 Composed November 1988 for Karin Coulon by Terry O'Neal.
 
-Steps: Hopbacks & Rocks as in "Siamsa Bierta" and either a plain schottish step
-or an elaborate hornpipe step to move on. One simple schottishe step is:
+Steps: Hopbacks & Rocks as in "Siamsa Beirte" and either a plain schottische
+step or an elaborate hornpipe step to move on. One simple schottische step is:
 Step-step-step-hop etc. (Count it as "1,2,3,4"). The elaborate Hornpipe step
-"tips" into the steps of the schottishe step, e.g.,
+"tips" into the steps of the schottische step, e.g.,
 tap-step-tap-step---tap-step-hop. (Count it as "&1,&2,&3,4"). Trebles and other
 ornaments can be added ad libitim. If the dancers fall behind the music, replace
 the hopbacks & rocks with the moving step done in place.
@@ -1306,7 +1306,7 @@ A round dance for 3 or 4 couples; 104, 120, or 48 bar reel.
 
   / 48: *Second Interlace.*\
     First couple dance with the couple on their Left, then they with the couple
-    on their left etc. around the the ring.
+    on their left etc. around the ring.
     / 8: Lady does the *Lady's Interlace* as in the *4-Hand Reel* while the Man
       mirrors her.
     / 4: All 4 *Circle Right* and set.
@@ -1337,7 +1337,7 @@ Another version:
 
 An $11 1/4 times 32$ bar jig for a square set of 4 couples.
 
-(First make people aware of their partner, corner, centra-corner, and opposite).
+(First make people aware of their partner, corner, contra-corner, and opposite).
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -1443,8 +1443,8 @@ An $11 1/4 times 32$ bar reel for a square set of 4 couples.
         $1 1/2$ by the Right and then your original corner by the Left. Men
         finish one place Left of home. Ladies need to anchor themselves at home.
       / 16: Repeat but turn the lady on your Right once by the Left hand then
-        turn your partner to by the Right to finish (she is in the other
-        direction around the set).
+        turn your partner by the Right to finish (she is in the other direction
+        around the set).
     / 16: Return Chain: Give _LEFT_ hand to your contra corner to start.
     / 8: Men Go Back to Back: Heads with sides on their Right.
     / 8: Around the House with the couple _not_ danced with.
@@ -1487,7 +1487,7 @@ An $11 1/4 times 32$ bar reel for a square set of 4 couples.
   @time:reel @shape:trios @level:everyone @source:arf @source:ifd @source:rne
 ], Cor na Síóg
 
-A $3 times 32$ bar reel for trio facing too longways progressive for as many as
+A $3 times 32$ bar reel for trio facing trio longways progressive for as many as
 will.
 
 #bars[
@@ -1727,7 +1727,7 @@ Traditional version
 
   / 8: *Hey for 3.*\
     Middle start forward and Right, the outer 2 turn out and back. (The middle
-    person has now turned around \~200°.
+    person has now turned around \~200°.)
 
   / 16: *Circles & Arches.*
     / 2: Circle Right.
@@ -1893,13 +1893,13 @@ A $12 1/2 times 32$ bar Jig for a square 8 hand set.
 == Caller's notes for The Glenbeigh Jig
 
 #block(breakable: false, bars[
-  / 16: Opening: *Lead Around & back.*
+  / 16: Opening: *Lead Around & Back.*
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Double
     Irish Hey.*
   / 64: 1st Figure: *Turn & Cross.*
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Double
     Irish Hey.*
-  / 48: 2nd Figure: *Men's chain, Fancy Men's Chain, Around the House.*
+  / 48: 2nd Figure: *Men's Chain, Fancy Men's Chain, Around the House.*
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Double
     Irish Hey.*
   / 16: 3rd Figure: *Grand Ladies Chain, Grand Around the House.*
@@ -2403,7 +2403,7 @@ Reynolds.
     / 8: Around the House, end facing partner.
     / 8: $1/2$ Telescope with Rights & Lefts home, 1st couple lead.
       / 2: $1/2$ Telescope with partner with Right hands joined, then
-      / 6: Right & Lefts home starting with your partner's Right.
+      / 6: Rights & Lefts home starting with your partner's Right.
     / 8: Repeat, 2nd couple leads, same hands.
     / 8: Skip Across:
       / 2: All skip diagonally across the set passing Right shoulders
@@ -2802,7 +2802,7 @@ A $12 1/2 times 32$ bar reel for 8 couples in a square, 2 couples per side.
     / 2: Turn Partner 2-hands in place.
 
   / 96: Body: *Slipsides, Corner Rings* (Left), *Couple Slipsides, Line Rings*
-    (Left), *Slipsides, Corner Link Arms, Couple Slipsides, Line Link Arms,
+    (Left), *Slipsides, Corner Link Arms, Couple Slipsides, Line Link Arms, Fast
     Grand Chain, Men Go Back to Back.*
     / 8: Slipsides changing places with your Partner and back.
     / 8: Corner Rings with couple around your closest corner.
@@ -2883,7 +2883,7 @@ Reset from a Scots' dance to an Irish dance by Terry O'Neal.
     / 2: 1s, turning around to their Right while doing 3s, go to the middle line
       of the set, man facing up, lady facing down. (1s are facing each other.)\
       Meanwhile, the 2s dance 7s just a little way up the sides almost to the
-      1st couples' home place.\
+      1st couple's home place.\
       We now have a diamond of 4, all facing in.
     / 2: All set (3s).
     / 12: All turn Right around to the next place to the Right in the diamond
@@ -3277,7 +3277,7 @@ man's Right is his "wife" and the lady on the man's Left is his "mistress."
     / 8: Long Swing in place; center trio uses Around the House hold.
 
   / 56: Body: *Irish Square & Circles, Ladies Rights & Lefts, Men's Hey for 3,
-    Ladies' Circles, Thread the Needle.*
+    Fountain, Thread the Needle.*
 
   / 24: 2nd Figure: *Arch & Telescope.*
     / 4: Center trio makes arches, advance; heads go through.
@@ -3303,7 +3303,7 @@ man's Right is his "wife" and the lady on the man's Left is his "mistress."
   / 32: Closing: *Bend the Ring & Circle.*
 ]
 
-== Caller's notes for the Seven Cuckolds
+== Caller's notes for The Seven Cuckolds
 
 #block(breakable: false, bars[
   / 8: Opening: *Advance & Retire with Sidestep.*
@@ -3589,7 +3589,7 @@ reversed; composed by Patrick Morris, 1995
   / 8: Closing: *Left Hand Star. Right hand back.*
 ]
 
-== Caller's notes for the Starry Plough
+== Caller's notes for The Starry Plough
 
 #block(breakable: false, bars[
   / 8: Opening: *Right Hand Star, Left hand back.*
@@ -3737,7 +3737,7 @@ An $8 times 32$ bar jig for a square 8 hand set.
 
 #pagebreak()
 
-= #dance-def[Triangle Dance][
+= The #dance-def[Triangle Dance][
   @time:reel @shape:other @source:new
 ]
 
@@ -3787,7 +3787,7 @@ Frank, 1995.\
     (1 is now 2; 2 is now 3; 3 is now 1.)
 ]
 
-== Caller's notes for the Triangle Dance
+== Caller's notes for The Triangle Dance
 
 #block(breakable: false, bars[
   / 8: *Circle Right & back.*
@@ -3834,8 +3834,8 @@ A $10 1/2 times 32$ bar jig for 4 couples in a square set.
       / 2: Fall back into place.
     / 4: They ring Right with 2nd man.
     / 4: Ring out the Dishrag (without releasing hands): 1s arch, 2s pass under
-      dancing forward. All turn out under the arm held that they hold in common
-      with their own partner. 2s arch, 1s back under.
+      dancing forward. All turn out under the arm that they hold in common with
+      their own partner. 2s arch, 1s back under.
     / 4: Ring Left.
     / 4: Swing to place.
     / 24: Repeat, 1st lady leads.
