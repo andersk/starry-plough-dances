@@ -1014,7 +1014,7 @@ dancers.
 - *Hey for 4.* Start by men passing Left shoulder in the center; Ladies casting
   right into their partner's place.
 - *Telescope-Star.* Right hand first always.
-- *Quick Square*.
+- *Quick Square.*
 - *Angle-Saxon Hey.* (Not on the corners!)
 - *Telescope.*
 - *Irish Square.*
@@ -2794,7 +2794,7 @@ A 3 or $4 times 32$ bar jig for couples in a circle (6 couples is good).
   @time:reel @shape:other @source:ifd
 ]
 
-A $12 1/2$ × 32 bar reel for 8 couples in a square, 2 couples per side.
+A $12 1/2 times 32$ bar reel for 8 couples in a square, 2 couples per side.
 
 #bars[
   / 16: Opening: *Lead Around & Turn Partner.*
@@ -3291,7 +3291,7 @@ man's Right is his "wife" and the lady on the man's Left is his "mistress."
     / 2: Center trio makes arches, advance; heads go through to home place.
     / 2: Heads & seconds do $1/2$ turn by Right.
 
-  / 56: *Body: Irish Square & Circles, Ladies Rights & Lefts, Men's Hey for 3,
+  / 56: Body: *Irish Square & Circles, Ladies Rights & Lefts, Men's Hey for 3,
     Fountain, Thread the Needle.*
 
   / 24: 3rd Figure: *Circular Sheepskin Hey.*\
@@ -3994,9 +3994,9 @@ side of him. The lady to his right is his "wife" and the lady to the left is his
       The men must keep their Diamond small and tight!
     / 8: Arches: Each Trio, as in the Fairy Reel. Mistress leads.
 
-  / 32: 1st Figure: *Advance & Retire* and *Around the House.* Heads, then
-    Sides. The hold for a trio Around the House is for all three to hold Right
-    hands on top, and all hold left hands below.
+  / 32: 1st Figure: *Advance & Retire* and *Around the House.*\
+    Heads, then Sides. The hold for a trio Around the House is for all three to
+    hold Right hands on top, and all hold left hands below.
 
   / 56: Body: *Slipsides, Stars and Sevens, Turn the Ladies, Squares & Diamonds,
     Arches.*
