@@ -1335,7 +1335,7 @@ Another version:
   @time:jig @shape:8-hand @source:arf
 ], Port Ochtair
 
-An $12 3/4 times 32$ bar jig for a square set of 4 couples.
+A $12 3/4 times 32$ bar jig for a square set of 4 couples.
 
 (First make people aware of their partner, corner, contra-corner, and opposite).
 
@@ -2189,7 +2189,7 @@ A $17 1/4 times 32$ Bar Reel for a square 8 hand set.
   @time:jig @shape:4-hand @source:ifd @source:rne
 ] (The Four Hand Jig), Plearaca Bandon
 
-A $8 1/2 times 32$ bar jig for 2 couples.
+An $8 1/2 times 32$ bar jig for 2 couples.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
