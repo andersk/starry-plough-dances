@@ -778,7 +778,7 @@ Here is how we count the sets at the Starry Plough:
 
     OR: 3s around circle for 3 bars, turn on 4th bar and repeat to place.
 
-  / 8: *#figure-def[Scots' Chain]:* Stepping: 3s. 4 Hands, couple face couple.\
+  / 8: *#figure-def[Scots Chain]:* Stepping: 3s. 4 Hands, couple face couple.\
     This is like a "Grand Chain," but for only 2 couples. Start by giving Right
     hand to opposite and Left to partner. 2 bars per hand. Continue till home.
     Take or give a courtesy turn at home.
@@ -1361,10 +1361,10 @@ An $11 1/4 times 32$ bar jig for a square set of 4 couples.
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Around
     the House.*
 
-  / 64: 2nd Figure: *Scots' Chain, Men's Chain, Fancy Men's Chain, Around the
+  / 64: 2nd Figure: *Scots Chain, Men's Chain, Fancy Men's Chain, Around the
     House.*\
     Heads then Sides.
-    / 8: Scots' Chain.
+    / 8: Scots Chain.
     / 8: Men's Chain.
     / 8: Fancy Men's Chain.
       / 3: Men turn $1 1/2$ in center by the Right hand.
@@ -1403,7 +1403,7 @@ An $11 1/4 times 32$ bar jig for a square set of 4 couples.
   / 32: 1st Figure: *Advance & Retire* and *Around the House.*
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Around
     the House.*
-  / 64: 2nd Figure: *Scots' Chain, Men's Chain, Fancy Men's Chain, Around the
+  / 64: 2nd Figure: *Scots Chain, Men's Chain, Fancy Men's Chain, Around the
     House.*
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Around
     the House.*
@@ -1605,7 +1605,7 @@ An $8 times 32$ bar 4-hand reel (2 couples facing).
 #bars[
   / 16: Opening: *Lead Around & Back.*
 
-  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots' Chain.*
+  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots Chain.*
     / 16: Irish Square.
     / 8: Quick 7s with partner:
       / 2: Sidestep, changing places with your partner.
@@ -1613,7 +1613,7 @@ An $8 times 32$ bar 4-hand reel (2 couples facing).
       / 4: Repeat.
     / 8: Star Right & Left home.
     / 8: Telescope with crossover ($1/2$ turn by the Right).
-    / 8: Scots' Chain.
+    / 8: Scots Chain.
 
   / 64: 1st Figure: *Ladies' Interlaces.*
     / 32: 1st Lady's Interlace:
@@ -1634,13 +1634,13 @@ An $8 times 32$ bar 4-hand reel (2 couples facing).
       / 8: $1/2$ Around the House to place.
     / 32: 2nd Lady's Interlace. 2nd lady leads and does as 1st lady did.
 
-  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots' Chain.*
+  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots Chain.*
 
   / 16: 2nd Figure:
     / 8: *Ladies' Chain.*
     / 8: *Around the House* to place.
 
-  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots' Chain.*
+  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots Chain.*
 
   / 16: Closing: *Lead Around & Back.*
 ]
@@ -1649,11 +1649,11 @@ An $8 times 32$ bar 4-hand reel (2 couples facing).
 
 #block(breakable: false, bars[
   / 16: Opening: *Lead Around & Back.*
-  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots' Chain.*
+  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots Chain.*
   / 64: 1st Figure: *Ladies' Interlaces.*
-  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots' Chain.*
+  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots Chain.*
   / 16: 2nd Figure: *Ladies' Chain.*
-  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots' Chain.*
+  / 48: Body: *Irish Square, Quick 7s, Stars, Telescope, Scots Chain.*
   / 16: Closing: *Lead Around & Back.*
 ])
 
@@ -2629,7 +2629,7 @@ An $8 times 32$ bar jig for a man between 2 ladies facing a lady between 2 men.
 ], Cornphiopa na Mhaiéin
 
 A 32 bar Hornpipe for couple facing couple, longways progressive. Hornpipe
-slipsides is similar to the Scots' Strathspey setting step. Composed for Maureen
+slipsides is similar to the Scots Strathspey setting step. Composed for Maureen
 Roddy by Terry O'Neal.
 
 #bars[
@@ -2876,7 +2876,7 @@ A $12 1/2 times 32$ bar reel for 8 couples in a square, 2 couples per side.
 ], Scots--Irish version
 
 A 32 bar reel, longways progressive, duple minor, proper.\
-Reset from a Scots' dance to an Irish dance by Terry O'Neal.
+Reset from a Scots dance to an Irish dance by Terry O'Neal.
 
 #bars[
   / 16: *Petronella.* (Make a diamond).
