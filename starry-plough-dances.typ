@@ -1335,7 +1335,7 @@ Another version:
   @time:jig @shape:8-hand @source:arf
 ], Port Ochtair
 
-An $11 1/4 times 32$ bar jig for a square set of 4 couples.
+An $12 3/4 times 32$ bar jig for a square set of 4 couples.
 
 (First make people aware of their partner, corner, contra-corner, and opposite).
 
@@ -2189,7 +2189,7 @@ A $17 1/4 times 32$ Bar Reel for a square 8 hand set.
   @time:jig @shape:4-hand @source:ifd @source:rne
 ] (The Four Hand Jig), Plearaca Bandon
 
-A $9 3/4 times 32$ bar jig for 2 couples.
+A $8 1/2 times 32$ bar jig for 2 couples.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -2419,7 +2419,7 @@ Reynolds.
     / 4: Turn partner by the Right elbow, to your partner's place.
     / 8: Same people repeat back across the set but use the other hand each
       time.
-    / 8: 2nd man & 1st lady repeat as above, same hands.
+    / 16: 2nd man & 1st lady repeat as above, same hands.
 
   / 48: Body: *Men's Chain, Ladies' Chain, Around the House, $1/2$ Telescope
     with Rights & Lefts, Skip Across.*
@@ -2495,7 +2495,7 @@ Reynolds.
   @time:jig @shape:6-hand @source:new @composer:terry
 ]
 
-A $6 times 32$ Bar Jig for 3 couples, proper, longways progressive.\
+A $2 1/2 times 32$ Bar Jig for 3 couples, proper, longways progressive.\
 Composed for Laura Evensen by Terry O'Neal.
 
 #bars[
@@ -2771,7 +2771,8 @@ A $3$ or $4 times 32$ bar jig for couples in a circle (6 couples is good).
     / 2: Turn partner with uncrossed hands to change places. Ladies finish
       inside the ring facing partners.
     / 8: Men repeat, but start Right and finish in Lead Around position.
-    / 8: Lead Around to place.
+
+  / 8: *Lead Around* to place.
 
   / 16: *Rings:* Circle Left and back to the Right with Promenade step.
 ]
@@ -2785,6 +2786,7 @@ A $3$ or $4 times 32$ bar jig for couples in a circle (6 couples is good).
   / 16: *Circles in Center* (Ladies Left, Men Right).
   / Couples × 4: *Flirtation.*
   / 16: *Dance Around the Outside.*
+  / 8: *Lead Around.*
   / 16: *Rings* Left & Right. Promenade step.
 ])
 
@@ -3238,9 +3240,9 @@ Teach the Star--Pull Through first.
   @time:reel @shape:other @source:new
 ]
 
-A $12 times 32$ bar reel for 4 ladies & 3 men; arranged as two couples (called
-heads & seconds) facing each other, and a trio (wmw) between them facing the
-head couple composed by Erica Lynn Frank, 1995. For brevity, the lady on the
+A $10 1/2 times 32$ bar reel for 4 ladies & 3 men; arranged as two couples
+(called heads & seconds) facing each other, and a trio (wmw) between them facing
+the head couple composed by Erica Lynn Frank, 1995. For brevity, the lady on the
 man's Right is his "wife" and the lady on the man's Left is his "mistress."
 
 #bars[
@@ -3926,7 +3928,7 @@ A 32 bar reel, longways progressive for as many as will, couple facing couple.
   @time:reel @shape:proper @level:everyone @source:arf @source:ifd @source:rne
 ], Tonnai Thoraigh
 
-\~$2 1/2 times 32$ reel, longways progressive proper
+\~$3 1/2 times 32$ bar reel, longways progressive proper
 
 The Formation: About 8 men in a line face the same number of women per set. The
 left shoulder of 1st man is toward the music. Divide them into groups of 2
@@ -3970,9 +3972,10 @@ once.
   @time:reel @shape:other @source:new
 ]
 
-A reel for a square set of four trios. Each trio is a man with a lady on either
-side of him. The lady to his right is his "wife" and the lady to the left is his
-"mistress." Composed 30 October 1995 by the Starry Plough advanced class.
+An $11 1/2 times 32$ bar reel for a square set of four trios. Each trio is a man
+with a lady on either side of him. The lady to his right is his "wife" and the
+lady to the left is his "mistress." Composed 30 October 1995 by the Starry
+Plough advanced class.
 
 #bars[
   / 32: Opening: *Bend the Ring and Circle.*
