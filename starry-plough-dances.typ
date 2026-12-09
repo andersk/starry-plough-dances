@@ -827,8 +827,8 @@ Here is how we count the sets at the Starry Plough:
       set. Drop hands at end.
     / 1: Dance to place.
 
-  / 8: *#figure-def[Star-Pull-Through]:* Stepping: 3s & 7s. 4 Hands, couple face
-    couple. Invented by Terry O'Neal.
+  / 8: *#figure-def[Star--Pull Through]:* Stepping: 3s & 7s. 4 Hands, couple
+    face couple. Invented by Terry O'Neal.
     / 2: Star by the Right hand exactly $1/2$ the way around the set. Stepping:
       3s.
     / 2: All 4: Slipsides through the center all at once going back-to-back with
@@ -1008,7 +1008,7 @@ Be sensible; some of these combinations don't work for some figures or some
 dancers.
 
 - *Circle, Star.* Alternate direction or hand.
-- *Star-Pull Through.* Right hand first always.
+- *Star--Pull Through.* Right hand first always.
 - *Irish Chain, Scots Chain.* Alternate.
 - *Men's Chain, Ladies' Chain.*
 - *Hey for 4.* Start by men passing Left shoulder in the center; Ladies casting
@@ -3138,7 +3138,7 @@ Composed by Terry O'Neal.
 
 A $16 1/2 times 32$ bar reel for a square set of 4 couples. Composed 17 July
 1994 by Terry O'Neal\
-Teach the Star-Pull Through first.
+Teach the Star--Pull Through first.
 
 #bars[
   / 32: Opening: *Lead Around* and *Grand Chain.*
@@ -3191,7 +3191,7 @@ Teach the Star-Pull Through first.
 
   / 80: 2nd Figure: Heads then sides.
     / 16: *Angle-Saxon Hey.*
-    / 8: *Star-Pull Through;* Right hands across first.
+    / 8: *Star--Pull Through;* Right hands across first.
     / 8: *Quick Square.*
     / 8: *Around the House.*
 
@@ -3222,7 +3222,7 @@ Teach the Star-Pull Through first.
   / 64: 1st Figure: *Slipsides Across Center* and *Around the House.*
   / 64: Body: *Single & Double Slipsides, Quick Single & Double Slipsides, See
     Saw.*
-  / 80: 2nd Figure: *Angle-Saxon Hey, Star-Pull Through, Quick Square, Around
+  / 80: 2nd Figure: *Angle-Saxon Hey, Star--Pull Through, Quick Square, Around
     the House.*
   / 64: Body: *Single & Double Slipsides, Quick Single & Double Slipsides, See
     Saw.*
