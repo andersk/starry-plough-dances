@@ -2736,7 +2736,7 @@ An $11 1/4 times 32$ Bar Reel for a square 8 hand set.
   @time:jig @shape:circle @source:arf @source:ifd
 ], Bainéis Uí Lonagáin
 
-A 3 or $4 times 32$ bar jig for couples in a circle (6 couples is good).
+A $3$ or $4 times 32$ bar jig for couples in a circle (6 couples is good).
 
 #bars[
   / 16: *Rings.*
