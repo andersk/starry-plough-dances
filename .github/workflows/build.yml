@@ -31,7 +31,7 @@ jobs:
           commit_message: "Reformat with typstyle"
       - uses: typst-community/setup-typst@v5.3.3
         with:
-          typst-version: ^0.14.0
+          typst-version: ^0.15.1
       - name: Compile PDF
         run: |
           mkdir dist
