@@ -1119,7 +1119,7 @@ step or an elaborate hornpipe step to move on. One simple schottische step is:
 Step-step-step-hop etc. (Count it as "1,2,3,4"). The elaborate Hornpipe step
 "tips" into the steps of the schottische step, e.g.,
 tap-step-tap-step---tap-step-hop. (Count it as "&1,&2,&3,4"). Trebles and other
-ornaments can be added ad libitim. If the dancers fall behind the music, replace
+ornaments can be added ad libitum. If the dancers fall behind the music, replace
 the hopbacks & rocks with the moving step done in place.
 
 #bars[
@@ -2467,7 +2467,7 @@ Reynolds.
   / 16: Closing: *$1/2$ reverse Lead Around & $1/2$ Around the House* to place;
     repeat the normal way.\
     Both $1/2$ Around the Houses are _normal_: the Right shoulder pulls back.
-    However, the $1/2$ Around the Houses continue in the direction began in the
+    However, the $1/2$ Around the Houses continue in the direction begun in the
     $1/2$ Lead Around.
 ]
 
