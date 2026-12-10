@@ -3785,7 +3785,7 @@ Frank, 1995.\
     / 2: All set.
     / 2: All cast right in place.
 
-  / 64: *Repeat* dance from new positions.\
+  / 128: *Repeat* dance twice more from new positions.\
     (1 is now 2; 2 is now 3; 3 is now 1.)
 ]
 
@@ -3797,7 +3797,7 @@ Frank, 1995.\
   / 8: *Circle Left & back.*
   / 24: *Interlaces & Turns.*
   / 8: *$1/2$ Turns.*
-  / 64: *Repeat* dance from new positions.
+  / 128: *Repeat* dance twice more from new positions.
 ])
 
 #pagebreak()
