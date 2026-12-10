@@ -1304,7 +1304,7 @@ A round dance for 3 or 4 couples; 104, 120, or 48 bar reel.
     Grand Chain but without hands. End up facing partner. (Can make it a mixer
     by passing partner last time if there are 3 couples.)
 
-  / 48: *Second Interlace.*\
+  / 48 or 64: *Second Interlace.*\
     First couple dance with the couple on their Left, then they with the couple
     on their left etc. around the ring.
     / 8: Lady does the *Lady's Interlace* as in the *4-Hand Reel* while the Man
