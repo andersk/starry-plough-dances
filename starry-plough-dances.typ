@@ -724,7 +724,7 @@ Here is how we count the sets at the Starry Plough:
     / 1: Drop partner's hand.
     / 1: Both turn toward each other to face back into the set.
 
-  / 8: *#figure-def[Link Arms]:* see Uillinn in Uillinn
+  / 8: *#figure-def[Link Arms]:* see *Uillinn in Uillinn*
 
   / 8: *#figure-def[Men's Chain]:* Stepping: 3s. 4 Hands, couple face couple.
     / 4: Men dance forward to and turn opposite lady by the Right.
@@ -878,7 +878,7 @@ Here is how we count the sets at the Starry Plough:
     bars by the Right and back by the Left. Sometimes it's done in 2 bar
     fragments.
 
-  / ?: *#figure-def[Waves]*: see *Tonnai Thoraigh*
+  / ?: *#figure-def[Waves]:* see *Tonnai Thoraigh*
 ]
 
 #pagebreak()<dances-start>
@@ -909,7 +909,7 @@ A 64 bar reel, longways progressive for as many as will. Couple faces couple.
     / 8: Telescope, head man and second lady lead.
     / 8: Star Left & Right.
 
-  / 8: *$1/2$ Around the House* to progress
+  / 8: *$1/2$ Around the House* to progress.
 ]
 
 == Caller's notes for Antrim Reel
@@ -1047,7 +1047,7 @@ dancers.
 - *Grand Ladies' Chain.*
 - *Grand Heys for 4:*
   #bars[
-    / 8: Ladies $1/2$ Right-Hand Star. Ladies full Left Hand Star back to face
+    / 8: Ladies $1/2$ Right Hand Star. Ladies full Left Hand Star back to face
       opposite and give him your Right shoulder.
     / 8: All Hey at once, all passing Left shoulders in the center at once.
   ]
@@ -1873,7 +1873,7 @@ A $12 1/2 times 32$ bar Jig for a square 8 hand set.
 
   / 48: 2nd Figure: *Men's Chains.* Couples 1 & 2 then couples 3 & 4.
     / 8: Men's Chain (plain).
-    / 8: Fancy Men's Chain
+    / 8: Fancy Men's Chain.
       / 3: Men turn $1 1/2$ in center by the Right hand.
       / 3: Men turn opposite lady by the Left hand.
       / 2: Men dance straight to place.
