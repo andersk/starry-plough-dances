@@ -1054,7 +1054,7 @@ dancers.
 - *Grand Scots-Irish Chain:* Heads do Scots; Sides do Irish. Other way back!
 - *Grand Quick Square:* Heads start it in reverse, sides do a regular quick
   square. Dance small on the sides and _big_ across the center. Other way back!\
-  The faint of heart do a Grand Irish square followed by a Grand Quick Square
+  The faint of heart do a Grand Irish Square followed by a Grand Quick Square
   back.
 
 #pagebreak()
@@ -1497,7 +1497,7 @@ will.
     / 16: Repeat, but Ring Left first.
 
   / 16: *Slipsides.*
-    / 4: Middles face person on their right, take their Right hand, and sidestep
+    / 4: Middles face person on their Right, take their Right hand, and sidestep
       to Middle's Left across the set, while the person on the middle's Left
       sidesteps Right. (Dance on your own side!) Set.
     / 4: Repeat back to place.
@@ -1931,7 +1931,7 @@ Do 3 times.
   / 8: *Heys for 3.*\
     2s face up, 1s & 3s face 2s; (or Starry Plough way: remain facing up or
     down). Men and ladies Hey separately but parallel, 1st & 2nd couples cast
-    right. 3rd couple casts Left.
+    Right. 3rd couple casts Left.
 
   / 8: *Couples Hey for 3.*\
     Couples take crossed hands; 2nd & 3rd couples face up & 1st couple face
@@ -2324,7 +2324,7 @@ by Terry O'Neal.
 
   / 48: Body: *Angle-Saxon Hey, Celtic Cross, Hey for 4, Irish Chain.*
     / 16: Angle-Saxon Hey.
-    / 16: Celtic cross.
+    / 16: Celtic Cross.
     / 8: Men pass LEFT shoulders and all Hey for 4 to place (this is on the
       ladies' diagonal).
     / 8: Irish Chain.
@@ -2563,7 +2563,7 @@ An $8 times 32$ bar jig for a man between 2 ladies facing a lady between 2 men.
       is done to the same places as "Diamonds". Middles Rise & Grind at the
       "Diamond" points while turning around.
     / 8: Quick 7s for the corners; corners dance on your own sides:\
-      Middles do 7s to their right in the center of the set to start, and
+      Middles do 7s to their Right in the center of the set to start, and
       continue back and forth as the corners, all finish in place.
     / 8: Right & Left Stars for the 3 on your own side.
     / 16: Telescope & Shuttle:
@@ -2981,7 +2981,7 @@ Each man has 2 ladies both on his right.
 
   / 8: *Trios $1/2$ Around the House* to face a new trio (progression).\
     One grip is for all 3 to cross their hands and take the hand of the one next
-    to them. Another grip is for all Three to take Right hands above, and Left
+    to them. Another grip is for all three to take Right hands above, and Left
     hands below.
 ]
 
@@ -3079,7 +3079,7 @@ Round dance for as many as will; Couples in a circle, 40 or 48 bar reel.\
 
   / 8: *Swing partner.*
 
-  / 8: *Link Arms:* Right to corner, Left to partner, Right to Corner; Face
+  / 8: *Link Arms:* Right to corner, Left to partner, Right to corner; Face
     partner.
 
   / 8: *Lead Around.*
@@ -3620,9 +3620,9 @@ a man's right is his normal partner. Composed for Carol Goodman by Terry O'Neal.
       / 1: Kiss opposite.
       / 1: Lines retire to place.
       / 1: Middles turn to face normal partner who faces back.
-      / 1: Kiss normal Partner.
+      / 1: Kiss normal partner.
       / 1: Middles turn to face other partner who faces back.
-      / 1: Kiss other Partner.
+      / 1: Kiss other partner.
       / 1: All turn to face opposite.
     / 16: Angle-Saxon Hey & Celtic Cross:\
       Outside dancers do an Angle-Saxon Hey, those who start on the Right go
