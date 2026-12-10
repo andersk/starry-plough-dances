@@ -357,8 +357,8 @@ You do again the indicated number of bars but with the differences noted.
 / First corners:
   1. In an 8-hand square set like the Berkeley Set, the first corners are the
     head men with their corners, the side ladies.
-  2. In a longways dance like the Haymaker's Jig, the first corners are the head
-    man and the last lady.
+  2. In a longways dance like the Haymaker's Jig, the first corners are the top
+    man and the bottom lady.
 / Opposite: The person of the opposite dancing gender standing directly across
   from you. Does not apply in a longways set of a line of men facing a line of
   ladies; in that case you are facing your partner.
@@ -367,8 +367,8 @@ You do again the indicated number of bars but with the differences noted.
 / Second corners:
   1. In an 8-hand square set like the Berkeley set, the second corners are the
     side men with their corners, the head ladies.
-  2. In a longways dance like the Haymaker's Jig, the second corners are the
-    head lady and the last man.
+  2. In a longways dance like the Haymaker's Jig, the second corners are the top
+    lady and the bottom man.
 / Set: The group of people dancing together, e.g., the four people in the 4-Hand
   Reel, the eight people in the 8-Hand Jig, the line of men and the line of
   women facing each other in the Haymaker's Jig.
@@ -904,9 +904,9 @@ A 64 bar reel, longways progressive for as many as will. Couple faces couple.
     / 8: Repeat to place.
 
   / 32: *Telescope and Star.*
-    / 8: Telescope, heads lead, no crossover.
+    / 8: Telescope, 1st couple leads, no crossover.
     / 8: Star Right & Left.
-    / 8: Telescope, head man and second lady lead.
+    / 8: Telescope, 1st man and 2nd lady lead.
     / 8: Star Left & Right.
 
   / 8: *$1/2$ Around the House* to progress.
@@ -3520,9 +3520,9 @@ Trios are a man with a lady on each side.
     Note: This is $1/2$ of a "Bend the Ring & Circle".
 
   / 8: *Around the House.*\
-    Head middles (with their backs to the music) face Right and swing that
-    person. Bottom middles swing dancer on their Left. Person on the Left of
-    head middle swing the person across the set. All swing to place.
+    Top middles (with their backs to the music) face Right and swing that
+    person. Bottom middles swing dancer on their Left. Person on the Left of top
+    middle swing the person across the set. All swing to place.
 
   / 8: *Advance & Retire, Advance & Pass Through.*\
     Face a new trio.
