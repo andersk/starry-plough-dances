@@ -3508,7 +3508,7 @@ Trios are a man with a lady on each side.
       Left hand of the lady on his Right and escorts her to his Left while the
       lady on the Left dances under their arch. The ladies have changed places.
     / 4: Same people with the same hands dance back to place.
-    / 8: Repeat but with the Right hand and the Lefthand lady.
+    / 8: Repeat but with the Right hand and the lady on the Left.
 
   / 8: *Right Hand Star, Left back.*
 
