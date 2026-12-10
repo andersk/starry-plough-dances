@@ -2256,8 +2256,8 @@ A $3 times 32$ bar 4-hand reel composed in 1981 for Simon Spaulding by Terry
 O'Neal.
 
 #bars[
-  / 32: Body: *Quick Square, Telescope-Star, Pull Through-Star, Slipside Partner
-    & Turn Opposite.*
+  / 32: Body: *Quick Square, Telescope-Star, Pull Through--Star, Slipside
+    Partner & Turn Opposite.*
     / 8: Quick Square.
     / 4: 1st couple lead $1/2$ Telescope--$1/2$ Right Hand Star to partner's
       place.
@@ -2288,8 +2288,8 @@ O'Neal.
     / 8: Men take the lady across from you (your partner) with crossed hands and
       Around the House with her till _both_ are at home.
 
-  / 32: Body: *Quick Square, Telescope-Star, Pull Through-Star, Slipside Partner
-    & Turn Opposite.*
+  / 32: Body: *Quick Square, Telescope-Star, Pull Through--Star, Slipside
+    Partner & Turn Opposite.*
 ]
 
 Bow to your friends, compliment the band, and kiss the composer.
@@ -2297,12 +2297,12 @@ Bow to your friends, compliment the band, and kiss the composer.
 == Caller's notes for The Iron Hand's Fancy
 
 #block(breakable: false, bars[
-  / 32: Body: *Quick Square, Telescope-Star, Pull Through-Star, Slipside Partner
-    & Turn Opposite.*
+  / 32: Body: *Quick Square, Telescope-Star, Pull Through--Star, Slipside
+    Partner & Turn Opposite.*
   / 16: *Hey for 4* on ladies' diagonal, *Around the House* with opposite.
   / 16: *Hey for 4* on men's diagonal, *Around the House* with partner.
-  / 32: Body: *Quick Square, Telescope-Star, Pull Through-Star, Slipside Partner
-    & Turn Opposite.*
+  / 32: Body: *Quick Square, Telescope-Star, Pull Through--Star, Slipside
+    Partner & Turn Opposite.*
 ])
 
 #pagebreak()
