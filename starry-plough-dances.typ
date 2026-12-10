@@ -1108,7 +1108,7 @@ Repeat whole dance as desired.
 
 = #dance-def[Carin's Hornpipe][
   @time:hornpipe @shape:improper @source:new @composer:terry
-], Cornphiopa na Cárinne
+], Cornphíopa na Cárinne
 
 Longways progressive for as many as will, couple facing couple up & down the
 hall.\
@@ -1828,7 +1828,7 @@ Redevised by Terry O'Neal
 
 = The #dance-def[Glenbeigh Jig][
   @time:jig @shape:8-hand @source:other
-], Port Glannbheithe
+], Port Ghleann Beithe
 
 A $12 1/2 times 32$ bar Jig for a square 8 hand set.
 
@@ -2626,7 +2626,7 @@ An $8 times 32$ bar jig for a man between 2 ladies facing a lady between 2 men.
 
 = #dance-def[Maureen's Hornpipe][
   @time:hornpipe @shape:improper @level:everyone @source:new @composer:terry
-], Cornphiopa na Mhaiéin
+], Cornphíopa na Mhaiéin
 
 A 32 bar Hornpipe for couple facing couple, longways progressive. Hornpipe
 slipsides is similar to the Scots Strathspey setting step. Composed for Maureen
