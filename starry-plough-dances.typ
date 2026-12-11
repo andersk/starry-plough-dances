@@ -180,7 +180,7 @@ In 1976, Simon Spaulding, then a music student at UC Berkeley, got permission
 from Bob Heaney, then the owner of the Starry Plough, to have a band he started
 called "The Nearly Gaelic Céilí Band" play on Monday evenings. An Irish dance
 performance group called "Rinnce Mór" used to dance to their music. I joined
-Rinnce Mór in 1978 in time to perform at the De Young museum in San Francisco
+Rinnce Mór in 1978 in time to perform at the de Young Museum in San Francisco
 for the Irish Exhibition. In 1980, a man named Donovan from the Celtic Institute
 convinced me to teach a class on Irish dancing. I approached Bob Heaney about
 doing it early on Monday evenings. He agreed, and we are going still. Many
@@ -357,7 +357,7 @@ You do again the indicated number of bars but with the differences noted.
 / First corners:
   1. In an 8-hand square set like the Berkeley Set, the first corners are the
     head men with their corners, the side ladies.
-  2. In a longways dance like the Haymaker's Jig, the first corners are the top
+  2. In a longways dance like The Haymaker's Jig, the first corners are the top
     man and the bottom lady.
 / Opposite: The person of the opposite dancing gender standing directly across
   from you. Does not apply in a longways set of a line of men facing a line of
@@ -365,13 +365,13 @@ You do again the indicated number of bars but with the differences noted.
 / Partner: The person with whom you are flirting the most. The lady usually
   stands on the Right of the man.
 / Second corners:
-  1. In an 8-hand square set like the Berkeley set, the second corners are the
+  1. In an 8-hand square set like the Berkeley Set, the second corners are the
     side men with their corners, the head ladies.
-  2. In a longways dance like the Haymaker's Jig, the second corners are the top
+  2. In a longways dance like The Haymaker's Jig, the second corners are the top
     lady and the bottom man.
 / Set: The group of people dancing together, e.g., the four people in the
-  Four-Hand Reel, the eight people in the Eight-Hand Jig, the line of men and
-  the line of women facing each other in the Haymaker's Jig.
+  Four-Hand Reel, the eight people in The Eight-Hand Jig, the line of men and
+  the line of women facing each other in The Haymaker's Jig.
 
 == The formations of the dances
 
@@ -493,7 +493,7 @@ At the Starry Plough, those who can do 7s & 3s become intermediate dancers.
 
 == Intermediates
 
-Teach the 4-hand dances, especially The Four-Hand Reel and the Humors of Bandon.
+Teach the 4-hand dances, especially The Four-Hand Reel and The Humors of Bandon.
 Work on timing and precision in the figures. Work a lot on stepping. Teach
 "low-clean style" and discourage attempts at "high style" until their style is
 "clean". Teach people how to leap into 3s and how to cut into 7s with one foot
@@ -565,10 +565,10 @@ Here is how we count the sets at the Starry Plough:
   2
 ]
 
-- Couple 1 is the "Top" or the "Leading Head"
-- Couple 2 is the "Bottom" or the "Trailing Head"
-- Couple 3 is the "Side" or the "Leading Side"
-- Couple 4 is the "Side" or the "Trailing Side"
+- Couple 1 is the "top" or the "leading head"
+- Couple 2 is the "bottom" or the "trailing head"
+- Couple 3 is the "side" or the "leading side"
+- Couple 4 is the "side" or the "trailing side"
 
 #bars[
   / 4: *#figure-def[Advance & Retire]* or *Forward & Back:* Stepping: 3s. Line
@@ -810,7 +810,7 @@ Here is how we count the sets at the Starry Plough:
       partner, set, and go back. Person dancing to their own Right dances
       behind.
     - *Couples Slipsides* or *Double Slipsides:* Couples change places and set
-      (e.g., the Siege of Ennis).\
+      (e.g., The Siege of Ennis).\
       In an 8-hand set, the heads start Right, sides Left. Couples dancing to
       their own Right dance behind.
 
@@ -851,7 +851,7 @@ Here is how we count the sets at the Starry Plough:
     / 2: 1st couple face each other, take Right hands, and dance 7s down between
       the 2nd couple. Meanwhile: 2nd couple face each other, and dance 7s up the
       outside.
-    / 2: Couples set or Couples change places with partner turning $1/2$ by the
+    / 2: Couples set or couples change places with partner turning $1/2$ by the
       Right hand.
     / 4: Repeat to place. 2nd couple leads down the middle.
 
@@ -1023,16 +1023,16 @@ dancers.
 
 == Figures for 8-hands
 
-- *Couple Slipsides* as in the High Caul Cap or the Morris Reel.
-- *Ladies'* and then *Men's Interlace* as in the High Caul Cap.
+- *Couple Slipsides* as in The High Caul Cap or The Morris Reel.
+- *Ladies'* and then *Men's Interlace* as in The High Caul Cap.
 - *Circular Sheepskin Hey:* 1st man cast and weave the set, followed by each
   dancer he has weaved in turn. Each dancer starts by casting Left and behind
   the dancer on their Right. Then he/she dances into the center when it's next
   possible and out of the set through the next hole; etc to place. Try 2 bars
   per start and move fast, or 4 bars per start and move easily.
 - *Return Chain.*
-- *Thread the Needle* as in the Sweets of May.
-- *The Rose* as in the Bonfire Dance.
+- *Thread the Needle* as in The Sweets of May.
+- *The Rose* as in The Bonfire Dance.
 
 == Some "Grand" figures
 
@@ -1051,7 +1051,7 @@ dancers.
       opposite and give him your Right shoulder.
     / 8: All Hey at once, all passing Left shoulders in the center at once.
   ]
-- *Grand Scots-Irish Chain:* Heads do Scots; Sides do Irish. Other way back!
+- *Grand Scots-Irish Chain:* Heads do Scots; sides do Irish. Other way back!
 - *Grand Quick Square:* Heads start it in reverse, sides do a regular quick
   square. Dance small on the sides and _big_ across the center. Other way back!\
   The faint of heart do a Grand Irish Square followed by a Grand Quick Square
@@ -1307,7 +1307,7 @@ A round dance for 3 or 4 couples; 104, 120, or 48 bar reel.
   / 48 or 64: *Second Interlace.*\
     First couple dance with the couple on their Left, then they with the couple
     on their Left etc. around the ring.
-    / 8: Lady does the *Lady's Interlace* as in the *4-Hand Reel* while the Man
+    / 8: Lady does the *Lady's Interlace* as in the *4-Hand Reel* while the man
       mirrors her.
     / 4: All 4 *Circle Right* and set.
     / 4: All 4 *Around the House* home, hands not crossed.
@@ -1363,7 +1363,7 @@ A $12 3/4 times 32$ bar jig for a square set of 4 couples.
 
   / 64: 2nd Figure: *Scots Chain, Men's Chain, Fancy Men's Chain, Around the
     House.*\
-    Heads then Sides.
+    Heads then sides.
     / 8: Scots Chain.
     / 8: Men's Chain.
     / 8: Fancy Men's Chain.
@@ -1737,7 +1737,7 @@ Traditional version
     / 2: Reform and Circle Right.
     / 2: Outer 2 make an arch and the Middle go under.
     / 2: Reform and Circle Left.
-    / 2: Reform the Line, (the outer 2 are switched).
+    / 2: Reform the line, (the outer 2 are switched).
 
   (Repeat whole dance as desired)
 
@@ -1858,14 +1858,14 @@ A $12 1/2 times 32$ bar Jig for a square 8-hand set.
 
   / 64: 1st Figure: *Turn & Cross.* 1st then 2nd, 3rd & 4th couples.
     / 8: Turn & Cross:
-      / 2: Active Couple turns by the LEFT in place.
-      / 2: Active Couple crosses and dances behind their opposites. Opposites
+      / 2: Active couple turns by the LEFT in place.
+      / 2: Active couple crosses and dances behind their opposites. Opposites
         move forward.
-      / 4: Active Couple turns by the Left behind their opposite couple and
+      / 4: Active couple turns by the Left behind their opposite couple and
         faces home.
     / 8: Cross & Turn:
-      / 4: Active Couple dances into the middle of the set and crosses to place.
-      / 4: Active Couple turns by the Left in place while the next active couple
+      / 4: Active couple dances into the middle of the set and crosses to place.
+      / 4: Active couple turns by the Left in place while the next active couple
         joins the turning. All couples join the turn at the very end.
 
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Double
@@ -1962,7 +1962,7 @@ Do 3 times.
 ])
 
 Another version of the dance was taught by Robert Reed.\
-All are proper (1st man's Left shoulder is toward the Music).\
+All are proper (1st man's Left shoulder is toward the music).\
 Do all the dance but don't swing partner in place, instead, start the dance
 over.
 
@@ -2085,7 +2085,7 @@ couples lead.
       / 2: Turn your partner once around by the Right elbow.
       / \~16: Etc. to the bottom of the set.
 
-  / \~4: *1st Couple to the top.*\
+  / \~4: *1st couple to the top.*\
     1st couple returns up the center to the top (swing or Promenade).
 
   / \~12: *Cast Off* and *Arch.*\
@@ -2215,13 +2215,13 @@ An $8 1/2 times 32$ bar jig for 2 couples.
   / 32: Body: *Slipsides* and *Crossover.*
 
   / 32: 2nd Figure: 7s Across the Center.
-    / 2: 1st Man, 2nd Lady take Right hands and dance 7s across the center
+    / 2: 1st man, 2nd lady take Right hands and dance 7s across the center
       between and beyond their partners.
     / 2: They face back the way they came and Set (Rise & Grind).
-    / 4: Turn partner (1st Man, 2nd Lady start inside with outside hand). All
+    / 4: Turn partner (1st man, 2nd lady start inside with outside hand). All
       finish in partner's place.
     / 8: Repeat to place, same people, other direction.
-    / 16: Repeat, 2nd Man, 1st Lady lead.
+    / 16: Repeat, 2nd man, 1st lady lead.
 
   / 32: Body: *Slipsides* and *Crossover.*
 
@@ -2414,7 +2414,7 @@ Reynolds.
 
   / 32: 1st Figure: *Slip Across the set with your opposite & turn.*
     / 2: 1st man & 2nd lady take _Right_ hands and Slipsides across the set (as
-      in the Humors of Bandon) and then
+      in The Humors of Bandon) and then
     / 2: 1st man & 2nd lady turn once around by the Left elbow.
     / 4: Turn partner by the Right elbow, to your partner's place.
     / 8: Same people repeat back across the set but use the other hand each
@@ -2520,7 +2520,7 @@ Composed for Laura Evensen by Terry O'Neal.
 
   / 48: *Sheepskin Heys.*
     / 24: Men's Sheepskin Hey:
-      / \~6: 1st Man leads behind the ladies' line and weaves the line followed
+      / \~6: 1st man leads behind the ladies' line and weaves the line followed
         by 2nd & 3rd men.
       / \~12: Last (3rd) man in line turns back around the center lady and leads
         the weave followed by 1st & 2nd men. 2nd man is now at the rear, so he
@@ -3036,9 +3036,9 @@ Composed by Terry O'Neal in 1979
 
   / 64: 2nd Figure: *Heys for 3* and *Rings & Arches.*
     / 8: 2nd couple casts inward and 1st lady gives Left shoulder to 2nd lady to
-      start Hey. 1st man does solo as in the Four-Hand Reel (2nd lady casts
+      start Hey. 1st man does solo as in The Four-Hand Reel (2nd lady casts
       Left; 2nd man Right).
-    / 16: Rings & Arches as in the Four-Hand Reel.
+    / 16: Rings & Arches as in The Four-Hand Reel.
     / 8: $1/2$ Around the House to place.
     / 32: Repeat, 2nd lady lead.
 
@@ -3069,7 +3069,7 @@ Composed by Terry O'Neal in 1979
   @time:reel @shape:circle @level:everyone @source:other @source:arf
 ]
 
-Round dance for as many as will; Couples in a circle, 40 or 48 bar reel.\
+Round dance for as many as will; couples in a circle, 40 or 48 bar reel.\
 (I saw a reference to this dance from about 1510.)
 
 #bars[
@@ -3079,7 +3079,7 @@ Round dance for as many as will; Couples in a circle, 40 or 48 bar reel.\
 
   / 8: *Swing partner.*
 
-  / 8: *Link Arms:* Right to corner, Left to partner, Right to corner; Face
+  / 8: *Link Arms:* Right to corner, Left to partner, Right to corner; face
     partner.
 
   / 8: *Lead Around.*
@@ -3204,7 +3204,7 @@ Teach the Star--Pull Through first.
     / 8: Head Men go Back to Back, but when you turn your partner, use both
       hands. Drop Right hands.
     / 8: Head Ladies go Back to Back: Start to the Right with Left in Left.
-    / 16: All Stamp & Clap as in the High Caul Cap.
+    / 16: All Stamp & Clap as in The High Caul Cap.
     / 32: Sides the same.
 
   / 64: Body: *Single & Double Slipsides, Quick Single & Double Slipsides, See
@@ -3255,7 +3255,7 @@ the man's Right is his "wife" and the lady on the man's Left is his "mistress."
     Fountain, Thread the Needle.*
     / 16: Heads & seconds do Irish Square while center trio circles Right, Left
       back, then circles Left, Right back.
-    / 8: Ladies do Rights & Lefts around center man; Head lady starts to her
+    / 8: Ladies do Rights & Lefts around center man; head lady starts to her
       Right. (Center wife casts Right to start.)
     / 8: Men's hey: Center man gives Right shoulder to head man to start Hey for
       3 on the men's diagonal. (Head man casts Right, second casts Left to
@@ -3342,7 +3342,7 @@ A 16 bar hornpipe for couples. Face partner & hold Right Hands.
     / 1: Dance 1 hornpipe step to the man's Left.
     / 1: Change places with partner with a hornpipe step starting on the man's
       Right and the lady's Left.
-    / 2: Repeat; Same feet.
+    / 2: Repeat; same feet.
 
   / 4: *Swing Around the House.*\
     Use a schottische step. Both hands are held as normal (Right over Left) and
@@ -3637,7 +3637,7 @@ a man's Right is his normal partner. Composed for Carol Goodman by Terry O'Neal.
       outsides cast out to start.
     / 8: Heys for 3 across the set. Middles start by dancing out of the set to
       the Right and turning Left while the outsides cast out again.
-    / 16: Slipsides (as in the Fairy Reel) with Kisses:
+    / 16: Slipsides (as in The Fairy Reel) with Kisses:
       / 2: Middles slipsides across the set with the dancer on their Right, the
         dancers left out dance on their own side.
       / 2: Those with a partner kiss, those without, set.
@@ -3704,7 +3704,7 @@ An $8 times 32$ bar jig for a square 8-hand set.
 
   / 16: 3rd Figure: *Arches.*
     / 2: Couples take inside hands; heads go out to the Right and sides to the
-      Left; Heads arch over sides.
+      Left; heads arch over sides.
     / 2: Release hands and turn about.
     / 4: Repeat to place, except that the side couples arch over.
     / 8: Repeat to the other side.
@@ -3714,7 +3714,7 @@ An $8 times 32$ bar jig for a square 8-hand set.
   / 16: 4th Figure: *Thread the Needle.*
     / 8: Make an 8-hand circle; 1st man drops his Left hand and 4th lady leads
       the rest of the set under the arch made by the 1st couple.
-    / 8: 1st Man Threads the Needle under the arch made by 4th couple.
+    / 8: 1st man Threads the Needle under the arch made by 4th couple.
 
   / 32: Body: *Crossover, Advance & Retire, Ring the Bells.*
 
@@ -3829,7 +3829,7 @@ A $10 1/2 times 32$ bar jig for 4 couples in a square set.
   / 96: 1st Figure: *Arches & Ring out the Dishrag.*
     / 8: Arches:
       / 2: 2nd lady takes 1st man's Left hand in her Right hand and dances
-        Arches as in the Fairy Reel. 1st man leads 2nd lady under an arch made
+        Arches as in The Fairy Reel. 1st man leads 2nd lady under an arch made
         by himself and 1st lady. 1st man follows under the arch.
       / 2: Repeat, Left hand up, 1st lady under arch.
       / 2: Repeat first arch.
@@ -3858,7 +3858,7 @@ A $10 1/2 times 32$ bar jig for 4 couples in a square set.
 
   / 48: Body: *Trios & Rings* (Left first).
 
-  / 32: Closing: *Crossover & Lead Around;* same as the Opening.
+  / 32: Closing: *Crossover & Lead Around;* same as the opening.
 ]
 
 == Caller's notes for The Trip to the Cottage
@@ -3982,37 +3982,37 @@ Plough advanced class.
 
   / 56: Body: *Slipsides, Stars and Sevens, Turn the Ladies, Squares & Diamonds,
     Arches.*
-    / 8: Slipsides: as in the Fairy Reel, the Men take their Wives and do 7s
-      across the set while the Mistresses do 7s on their own side.
-    / 8: Repeat, but the Men take their Mistresses this time.
+    / 8: Slipsides: as in The Fairy Reel, the men take their wives and do 7s
+      across the set while the mistresses do 7s on their own side.
+    / 8: Repeat, but the men take their mistresses this time.
     / 8: Stars and Sevens:
       / 4: Men do a Right Hand Star.\
         Meanwhile, the ladies do quick 7s with their co-partners.
       / 4: Men do a Left Hand Star.\
         Meanwhile, the ladies do quick 7s with their corners.
-    / 8: Turn the Ladies: Men turn their Wife by the Right, their Mistress by
-      the Left, and their Wife again by the Right.
-    / 16: Squares and Diamonds: Head trios turn to face the trios on their
-      Right. Each set of six now does Squares and Diamonds as in the Fairy Reel.
+    / 8: Turn the Ladies: men turn their wife by the Right, their mistress by
+      the Left, and their wife again by the Right.
+    / 16: Squares and Diamonds: head trios turn to face the trios on their
+      Right. Each set of six now does Squares and Diamonds as in The Fairy Reel.
       The men must keep their Diamond small and tight!
-    / 8: Arches: Each Trio, as in the Fairy Reel. Mistress leads.
+    / 8: Arches: each Trio, as in The Fairy Reel. Mistress leads.
 
   / 32: 1st Figure: *Advance & Retire* and *Around the House.*\
-    Heads, then Sides. The hold for a trio Around the House is for all three to
+    Heads, then sides. The hold for a trio Around the House is for all three to
     hold Right hands on top, and all hold Left hands below.
 
   / 56: Body: *Slipsides, Stars and Sevens, Turn the Ladies, Squares & Diamonds,
     Arches.*
 
   / 32: 2nd Figure: *Ladies' Celtic Cross.*\
-    Heads, then Sides. Wives start into the center, mistresses cast in place.
+    Heads, then sides. Wives start into the center, mistresses cast in place.
     Men rest and admire.
 
   / 56: Body: *Slipsides, Stars and Sevens, Turn the Ladies, Squares & Diamonds,
     Arches.*
 
   / 32: 3rd Figure: *Men's Chain* (in trios, and with Around the House).\
-    Heads, then Sides. The men turn both ladies each time. Right hands with both
+    Heads, then sides. The men turn both ladies each time. Right hands with both
     opposite ladies and Left to his own two ladies.
 
   / 56: Body: *Slipsides, Stars and Sevens, Turn the Ladies, Squares & Diamonds,
