@@ -1307,7 +1307,7 @@ A round dance for 3 or 4 couples; 104, 120, or 48 bar reel.
   / 48 or 64: *Second Interlace.*\
     First couple dance with the couple on their Left, then they with the couple
     on their Left etc. around the ring.
-    / 8: Lady does the *Lady's Interlace* as in the *4-Hand Reel* while the man
+    / 8: Lady does the *Lady's Interlace* as in The Four-Hand Reel while the man
       mirrors her.
     / 4: All 4 *Circle Right* and set.
     / 4: All 4 *Around the House* home, hands not crossed.
@@ -1830,7 +1830,7 @@ Redevised by Terry O'Neal
   @time:jig @shape:8-hand @source:other
 ], Port Ghleann Beithe
 
-A $12 1/2 times 32$ bar Jig for a square 8-hand set.
+A $12 1/2 times 32$ bar jig for a square 8-hand set.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -2114,7 +2114,7 @@ couples lead.
   @time:reel @shape:8-hand @source:arf @source:ifd
 ]
 
-A $17 1/4 times 32$ Bar Reel for a square 8-hand set.
+A $17 1/4 times 32$ bar reel for a square 8-hand set.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -2495,7 +2495,7 @@ Reynolds.
   @time:jig @shape:6-hand @source:new @composer:terry
 ]
 
-A $2 1/2 times 32$ Bar Jig for 3 couples, proper, longways progressive.\
+A $2 1/2 times 32$ bar jig for 3 couples, proper, longways progressive.\
 Composed for Laura Evensen by Terry O'Neal.
 
 #bars[
@@ -2628,7 +2628,7 @@ An $8 times 32$ bar jig for a man between 2 ladies facing a lady between 2 men.
   @time:hornpipe @shape:improper @level:everyone @source:new @composer:terry
 ], Cornphíopa na Mhaiéin
 
-A 32 bar Hornpipe for couple facing couple, longways progressive. Hornpipe
+A 32 bar hornpipe for couple facing couple, longways progressive. Hornpipe
 slipsides is similar to the Scots Strathspey setting step. Composed for Maureen
 Roddy by Terry O'Neal.
 
@@ -2679,7 +2679,7 @@ Roddy by Terry O'Neal.
   @time:reel @shape:8-hand @source:arf
 ]
 
-An $11 1/4 times 32$ Bar Reel for a square 8-hand set.
+An $11 1/4 times 32$ bar reel for a square 8-hand set.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -3329,7 +3329,7 @@ the man's Right is his "wife" and the lady on the man's Left is his "mistress."
   @time:hornpipe @shape:other @source:other
 ]
 
-A 16 bar hornpipe for couples. Face partner & hold Right Hands.
+A 16 bar hornpipe for couples. Face partner & hold Right hands.
 
 #bars[
   / 8: *Sides, Hopbacks & Rocks.*
@@ -3995,7 +3995,7 @@ Plough advanced class.
     / 16: Squares and Diamonds: head trios turn to face the trios on their
       Right. Each set of six now does Squares and Diamonds as in The Fairy Reel.
       The men must keep their Diamond small and tight!
-    / 8: Arches: each Trio, as in The Fairy Reel. Mistress leads.
+    / 8: Arches: each trio, as in The Fairy Reel. Mistress leads.
 
   / 32: 1st Figure: *Advance & Retire* and *Around the House.*\
     Heads, then sides. The hold for a trio Around the House is for all three to
