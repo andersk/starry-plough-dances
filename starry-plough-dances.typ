@@ -362,7 +362,7 @@ You do again the indicated number of bars but with the differences noted.
 / Opposite: The person of the opposite dancing gender standing directly across
   from you. Does not apply in a longways set of a line of men facing a line of
   ladies; in that case you are facing your partner.
-/ Partner: The person with whom you are flirting the most. The lady usually
+/ Partner: The person with whom you are dancing the most. The lady usually
   stands on the Right of the man.
 / Second corners:
   1. In an 8-hand square set like the Berkeley Set, the second corners are the
