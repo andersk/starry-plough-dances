@@ -565,10 +565,10 @@ Here is how we count the sets at the Starry Plough:
   2
 ]
 
-- Couple 1 is the "top" or the "leading head"
-- Couple 2 is the "bottom" or the "trailing head"
-- Couple 3 is the "side" or the "leading side"
-- Couple 4 is the "side" or the "trailing side"
+- 1st couple is the "top"
+- 2nd couple is the "bottom"
+- 1st and 2nd couples are the "heads"
+- 3rd and 4th couples are the "sides"
 
 #bars[
   / 4: *#figure-def[Advance & Retire]* or *Forward & Back:* Stepping: 3s. Line
@@ -1378,15 +1378,14 @@ A $12 3/4 times 32$ bar jig for a square set of 4 couples.
     the House.*
 
   / 32: 3rd Figure: *Arches.*
-    / 2: Heads turn once around (crossed hands) to center, leading heads make an
-      arch with their Right hands.
-    / 2: Bottom lady through the arch quickly, meanwhile leading heads turn
-      $1/2$.
-    / 2: Bottom man through the arch.
+    / 2: Heads turn once around (crossed hands) to center, 1st couple makes an
+      arch with Right hands.
+    / 2: 2nd lady through the arch quickly, meanwhile 1st couple turns $1/2$.
+    / 2: 2nd man through the arch.
     / 2: All turn partner both hands to contrary places.
-    / 8: Repeat to original places; bottoms make the arches.
-    / 16: Sides repeat. The leading sides are the couple to the Right of leading
-      heads.
+    / 8: Heads repeat to original places; 2nd couple makes the arches.
+    / 16: Sides repeat. 3rd couple (Right of 1st couple) makes the arches, then
+      4th couple.
 
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Around
     the House.*
@@ -1873,7 +1872,7 @@ A $12 1/2 times 32$ bar jig for a square 8-hand set.
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Double
     Irish Hey.*
 
-  / 48: 2nd Figure: *Men's Chains.* Couples 1 & 2 then couples 3 & 4.
+  / 48: 2nd Figure: *Men's Chains.* 1st & 2nd couples then 3rd & 4th couples.
     / 8: Men's Chain (plain).
     / 8: Fancy Men's Chain.
       / 3: Men turn $1 1/2$ in center by the Right hand.
@@ -2834,10 +2833,10 @@ A $12 1/2 times 32$ bar reel for 8 couples in a square, 2 couples per side.
     Grand Chain, Men Go Back to Back.*
 
   / 32: 2nd Figure: *Arches.*
-    / 2: All 4 head couples advance to center and each leading head couple makes
-      an arch with their partners with both hands.
+    / 2: All 4 head couples advance to center and each top couple makes an arch
+      with their partners with both hands.
     / 1: Bottom ladies through the arches.
-    / 1: Leading heads turn $1/2$.
+    / 1: Top couples turn $1/2$.
     / 1: Bottom men through the arches.
     / 3: All turn partner with both hands to contrary places.
     / 8: Repeat to original places. Bottoms make the arches.
