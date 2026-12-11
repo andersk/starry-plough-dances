@@ -2294,8 +2294,6 @@ O'Neal.
     Partner & Turn Opposite.*
 ]
 
-Bow to your friends, compliment the band, and kiss the composer.
-
 == Caller's notes for The Iron Hand's Fancy
 
 #block(breakable: false, bars[
@@ -2317,12 +2315,12 @@ A $6 times 32$ bar 4-hand reel. Composed April 1982 for Jocelyn Bronnwyn
 Reynolds by Terry O'Neal.
 
 #bars[
-  / 8: Opening: *Forward & Kiss.*
-    / 2: Advance to and kiss opposite. (Forward, Kiss)
+  / 8: Opening: *Forward & Honor.*
+    / 2: Advance to and honor opposite. (Forward, Honor)
     / 2: Retire to place and turn to face partner. (Back, Turn)
-    / 2: Advance to and kiss partner. (Forward, Kiss)
+    / 2: Advance to and honor partner. (Forward, Honor)
     / 2: Retire to place and turn to face opposite. (Back, Turn)
-    (Forward, kiss, back, turn, Forward, kiss, back, turn)
+    (Forward, honor, back, turn, Forward, honor, back, turn)
 
   / 48: Body: *Angle-Saxon Hey, Celtic Cross, Hey for 4, Irish Chain.*
     / 16: Angle-Saxon Hey.
@@ -2345,32 +2343,29 @@ Reynolds by Terry O'Neal.
 
   / 48: Body: *Angle-Saxon Hey, Celtic Cross, Hey for 4, Irish Chain.*
 
-  / 16: 2nd Figure: *Telescope & Kiss.*
-    / 4: 1st couple lead the telescope (7s) and kiss partner (2 × 3s). (Kiss on
-      the 2nd 3).
-    / 4: 2nd couple lead back (as usual). Kiss partner again and turn to your
+  / 16: 2nd Figure: *Telescope & Honor.*
+    / 4: 1st couple lead the telescope (7s) and honor partner (2 × 3s).
+    / 4: 2nd couple lead back (as usual). Honor partner again and turn to your
       opposite.
-    / 8: Repeat, 2nd man & 1st lady leading (kiss opposite twice).
+    / 8: Repeat, 2nd man & 1st lady leading (honor opposite twice).
 
   / 48: Body: *Angle-Saxon Hey, Celtic Cross, Hey for 4, Irish Chain.*
 
-  / 8: Closing: *Circle & Kiss.*
-    / 4: All circle Right _one_ place and kiss your opposite.
-    / 4: All circle Left to place and kiss your partner.
+  / 8: Closing: *Circle & Honor.*
+    / 4: All circle Right _one_ place and honor your opposite.
+    / 4: All circle Left to place and honor your partner.
 ]
-
-Bow to your friends, compliment the band, and kiss the composer.
 
 == Caller's notes for Jocelyn Bronnwyn's Fancy
 
 #block(breakable: false, bars[
-  / 8: Opening: *Forward & Kiss.*
+  / 8: Opening: *Forward & Honor.*
   / 48: Body: *Angle-Saxon Hey, Celtic Cross, Hey for 4, Irish Chain.*
   / 16: 1st Figure: *Heys for 3.*
   / 48: Body: *Angle-Saxon Hey, Celtic Cross, Hey for 4, Irish Chain.*
-  / 16: 2nd Figure: *Telescope & Kiss.*
+  / 16: 2nd Figure: *Telescope & Honor.*
   / 48: Body: *Angle-Saxon Hey, Celtic Cross, Hey for 4, Irish Chain.*
-  / 8: Closing: *Circle & Kiss.*
+  / 8: Closing: *Circle & Honor.*
 ])
 
 #pagebreak()
@@ -3571,10 +3566,10 @@ reversed. Composed by Patrick Morris, 1995.
 
   / 48: 1st Figure: *Processional.*
     / 8: 1st man and the lady opposite Slipside down the center (no farther than
-      the third couple). Kiss while setting. Slipsides back.
-    / 8: 1st and second couple set at the bottom, kissing while setting, and
+      the third couple). Honor while setting. Slipsides back.
+    / 8: 1st and second couple set at the bottom, honoring while setting, and
       Slipside up and back.
-    / 8: The third time all three couples kiss while setting, Slipside up the
+    / 8: The third time all three couples honor while setting, Slipside up the
       set and back.
     / 24: Repeat, starting with the bottom couple.
 
@@ -3615,16 +3610,16 @@ A $3 times 32$ bar reel for a man & 2 ladies facing a lady & 2 men. The lady on
 a man's Right is his normal partner. Composed for Carol Goodman by Terry O'Neal.
 
 #bars[
-  / 32: Body: *Forward & Kiss, Angle-Saxon Hey & Celtic Cross, Fast Grand
+  / 32: Body: *Forward & Honor, Angle-Saxon Hey & Celtic Cross, Fast Grand
     Chain.*
-    / 8: Forward & Kiss:
+    / 8: Forward & Honor:
       / 1: Lines dance forward and meet.
-      / 1: Kiss opposite.
+      / 1: Honor opposite.
       / 1: Lines retire to place.
       / 1: Middles turn to face normal partner who faces back.
-      / 1: Kiss normal partner.
+      / 1: Honor normal partner.
       / 1: Middles turn to face other partner who faces back.
-      / 1: Kiss other partner.
+      / 1: Honor other partner.
       / 1: All turn to face opposite.
     / 16: Angle-Saxon Hey & Celtic Cross:\
       Outside dancers do an Angle-Saxon Hey, those who start on the Right go
@@ -3639,26 +3634,26 @@ a man's Right is his normal partner. Composed for Carol Goodman by Terry O'Neal.
       outsides cast out to start.
     / 8: Heys for 3 across the set. Middles start by dancing out of the set to
       the Right and turning Left while the outsides cast out again.
-    / 16: Slipsides (as in The Fairy Reel) with Kisses:
+    / 16: Slipsides (as in The Fairy Reel) and Honor:
       / 2: Middles slipsides across the set with the dancer on their Right, the
         dancers left out dance on their own side.
-      / 2: Those with a partner kiss, those without, set.
+      / 2: Those with a partner honor, those without, set.
       / 2: Middles and their partners slipsides home, the dancers left out dance
         home.
-      / 2: Those holding hands kiss and turn, others set.
+      / 2: Those holding hands honor and turn, others set.
       / 8: Repeat, middles take the dancer on their Left.
 
-  / 32: Body: *Forward & Kiss, Angle-Saxon Hey & Celtic Cross, Fast Grand
+  / 32: Body: *Forward & Honor, Angle-Saxon Hey & Celtic Cross, Fast Grand
     Chain.*
 ]
 
 == Caller's notes for Sweet Carol's Fancy
 
 #block(breakable: false, bars[
-  / 32: Body: *Forward & Kiss, Angle-Saxon Hey & Celtic Cross, Fast Grand
+  / 32: Body: *Forward & Honor, Angle-Saxon Hey & Celtic Cross, Fast Grand
     Chain.*
   / 32: Figure: *Heys for 3* and *Slipsides.*
-  / 32: Body: *Forward & Kiss, Angle-Saxon Hey & Celtic Cross, Fast Grand
+  / 32: Body: *Forward & Honor, Angle-Saxon Hey & Celtic Cross, Fast Grand
     Chain.*
 ])
 
