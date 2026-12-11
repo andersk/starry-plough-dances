@@ -3287,7 +3287,7 @@ man's Right is his "wife" and the lady on the man's Left is his "mistress."
       turns wife by Right elbow & mistress by Left elbow.
     / 2: Center trio makes arches, advance; seconds go through.
     / 2: Heads & seconds do $1/2$ turn by Right.
-    / 4: Center trio makes arches, advance; heads go through; all set
+    / 4: Center trio makes arches, advance; heads go through; all set.
     / 4: Heads & seconds do other $1/2$ Telescope with $1/2$ turn while center
       man turns Right lady by Right elbow & Left lady by Left elbow.
     / 2: Center trio makes arches, advance; seconds go through to home place.
