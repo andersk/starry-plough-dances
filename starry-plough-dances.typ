@@ -1808,7 +1808,7 @@ Redevised by Terry O'Neal
     / 8: Hey for 3 across the set.\
       Middles out to their Right, ends turn out and around to start. Middles
       give a Left shoulder to their 1st corner. Their partner on their Right
-      follows them in the hey.
+      follows them in the Hey.
   / 16: *Circles & Arches* in trios.
   / 8: *Advance & Retire, Advance & Pass Through* (progression).
 ]
@@ -1954,7 +1954,7 @@ Do 3 times.
   / 8: *Ring* Left & then Right.
   / 8: *Slipsides.*
   / 8: *Heys for 3.*
-  / (8: Could do a hey across the dance here.)
+  / (8: Could do a Hey across the dance here.)
   / 8: *Couples Hey for 3.*
   / 8: *Waves* (Dip & Dive), (over at the top).
   / 8: *Chain* (Nonesuch Hey).
@@ -3257,7 +3257,7 @@ the man's Right is his "wife" and the lady on the man's Left is his "mistress."
       back, then circles Left, Right back.
     / 8: Ladies do Rights & Lefts around center man; head lady starts to her
       Right. (Center wife casts Right to start.)
-    / 8: Men's hey: Center man gives Right shoulder to head man to start Hey for
+    / 8: Men's Hey: Center man gives Right shoulder to head man to start Hey for
       3 on the men's diagonal. (Head man casts Right, second casts Left to
       start.)
     / 8: Fountain: Ladies Circle Right & back around center man while center man
