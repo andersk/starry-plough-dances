@@ -1472,7 +1472,7 @@ An $11 1/4 times 32$ bar reel for a square set of 4 couples.
   / 16: Opening: *Lead Around & Back.*
   / 80: Body: *Slipsides, Chain Home, Side Across, Return Chain, Men Go Back to
     Back, Around the House.*
-  / 32: 1st Figure: *Advance & Retire* and *Around the House.*
+  / 32: 1st Figure: *Advance & Retire* twice and *Around the House.*
   / 80: Body: *Slipsides, Chain Home, Side Across, Return Chain, Men Go Back to
     Back, Around the House.*
   / 32: 2nd Figure: *Ladies' Chain, Around the House.*
