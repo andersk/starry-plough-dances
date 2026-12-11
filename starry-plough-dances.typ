@@ -3477,16 +3477,16 @@ An $18 1/2 times 32$ bar reel for 8 or 6 couples in a circle.
 #block(breakable: false, bars[
   / 16: Opening: *Lead Around & Back.*
   / 64: Body: *Slipsides, Ring Right, Slipsides, Ring Left, Grand Chain, Link
-    Arms, Around the House.*
+    Arms, Swing.*
   / 64: 1st Figure: *Advance & Retire, Swing.*
   / 64: Body: *Slipsides, Ring Right, Slipsides, Ring Left, Grand Chain, Link
-    Arms, Around the House.*
+    Arms, Swing.*
   / 96: 2nd Figure: *Men's Chain, Link Arms.*
   / 64: Body: *Slipsides, Ring Right, Slipsides, Ring Left, Grand Chain, Link
-    Arms, Around the House.*
+    Arms, Swing.*
   / 128: 3rd Figure: *Advance & Retire, Advance & Turn, Arch.*
   / 64: Body: *Slipsides, Ring Right, Slipsides, Ring Left, Grand Chain, Link
-    Arms, Around the House.*
+    Arms, Swing.*
   / 32: Closing: *Lead Around & Back, Long Around the House.*
 ])
 
