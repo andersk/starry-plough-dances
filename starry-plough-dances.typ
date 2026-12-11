@@ -1011,7 +1011,7 @@ dancers.
 - *Star--Pull Through.* Right hand first always.
 - *Irish Chain, Scots Chain.* Alternate.
 - *Men's Chain, Ladies' Chain.*
-- *Hey for 4.* Start by men passing Left shoulder in the center; Ladies casting
+- *Hey for 4.* Start by men passing Left shoulder in the center; ladies casting
   Right into their partner's place.
 - *Telescope-Star.* Right hand first always.
 - *Quick Square.*
@@ -2311,7 +2311,7 @@ Bow to your friends, compliment the band, and kiss the composer.
   @time:reel @shape:4-hand @source:new @composer:terry
 ], Plearaca na Jocelyn Bronnwyn
 
-A $6 times 32$ bar 4 Hand Reel composed April 1982 for Jocelyn Bronnwyn Reynolds
+A $6 times 32$ bar 4 hand reel composed April 1982 for Jocelyn Bronnwyn Reynolds
 by Terry O'Neal.
 
 #bars[
@@ -2918,7 +2918,7 @@ A 64 bar jig for 6 (or any even \# of) couples in a circle\
 Count off as 1st or 2nd couples
 
 #bars[
-  / 8: *Lead Around & back* (short).\
+  / 8: *Lead Around & Back* (short).\
     Men finish Right shoulder into the center.
 
   / 8: *Rise & Grind* and *Turn.* Face your partner, Right foot and hand.
