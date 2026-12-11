@@ -615,9 +615,11 @@ Here is how we count the sets at the Starry Plough:
     Stolen from Hugh Foss by Terry O'Neal.
     / 2: Men cast Right in place, ladies pass Right shoulder and turn 90° Right
       in center.
-    / 2: Men, following their partner, pass opposite lady by Right shoulder into
-      center and follow partner but one corner behind.
-    / 12: Continue till the end of the 2nd phrase of music.
+    / 2: Ladies pass opposite men by Right shoulder into their corners and turn
+      around to the Right, men pass Right shoulder and turn 90° Right in center.
+    / 2: Men advance into the empty corners and turn around to the Right, ladies
+      pass Right shoulder and turn 90° Right in center.
+    / 10: Repeat 5 more times.
 
   / 16: *#figure-def[Diamond]:* Stepping: 7s & 3s. (Usually done as *Squares &
     Diamonds*)\
@@ -2324,8 +2326,8 @@ Reynolds by Terry O'Neal.
 
   / 48: Body: *Angle-Saxon Hey, Celtic Cross, Hey for 4, Irish Chain.*
     / 16: Angle-Saxon Hey.
-    / 16: Celtic Cross.
-    / 8: Men pass LEFT shoulders and all Hey for 4 to place (this is on the
+    / 14: Celtic Cross, until the men would pass a fourth time. Instead,
+    / 10: Men pass LEFT shoulders and all Hey for 4 to place (this is on the
       ladies' diagonal).
     / 8: Irish Chain.
 
