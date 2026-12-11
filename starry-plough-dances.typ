@@ -352,7 +352,7 @@ You do again the indicated number of bars but with the differences noted.
 / Corner: When your partner is next to you, your corner is also next to you but
   on your other side. A man's corner is on his Left; a lady's corner is on her
   Right.
-/ Couple: You and your partner. The person dancing as a man stands to the left
+/ Couple: You and your partner. The person dancing as a man stands to the Left
   of the person dancing as a lady or opposite her.
 / First corners:
   1. In an 8-hand square set like the Berkeley Set, the first corners are the
@@ -734,7 +734,7 @@ Here is how we count the sets at the Starry Plough:
 
   / 8: *#figure-def[Men Go Back to Back]:* Stepping: 7s & 3s. 4 Hands, couple
     face couple.
-    / 2: _ALL_ dancers do 7s to their own left: Men, holding their partner's
+    / 2: _ALL_ dancers do 7s to their own Left: Men, holding their partner's
       Right hand, pass the other man back to back and take the Left hand of the
       other man's partner forming a circle of 4 with the men facing out and the
       ladies facing in.
@@ -899,8 +899,8 @@ A 64 bar reel, longways progressive for as many as will. Couple faces couple.
 
   / 16: *Sidestep and Heys.*
     / 4: Sidestep with partner (7s & 3s).
-    / 2: Ladies, change places passing left shoulders (3s).
-    / 2: Men, change places passing left shoulders (3s).
+    / 2: Ladies, change places passing Left shoulders (3s).
+    / 2: Men, change places passing Left shoulders (3s).
     / 8: Repeat to place.
 
   / 32: *Telescope and Star.*
@@ -1012,7 +1012,7 @@ dancers.
 - *Irish Chain, Scots Chain.* Alternate.
 - *Men's Chain, Ladies' Chain.*
 - *Hey for 4.* Start by men passing Left shoulder in the center; Ladies casting
-  right into their partner's place.
+  Right into their partner's place.
 - *Telescope-Star.* Right hand first always.
 - *Quick Square.*
 - *Angle-Saxon Hey.* (Not on the corners!)
@@ -1038,7 +1038,7 @@ dancers.
 
 - *Grand Celtic Cross* (Celtic Crash):
   #bars[
-    / 1: All men pass right shoulders in the center.
+    / 1: All men pass Right shoulders in the center.
     / 1: Turn Right, and dance out to the place of the next lady on their Right.
       Meanwhile the ladies cast Right into their partner's place.
     / 14: Repeat, alternating men and women through the center. Ladies dash for
@@ -1306,7 +1306,7 @@ A round dance for 3 or 4 couples; 104, 120, or 48 bar reel.
 
   / 48 or 64: *Second Interlace.*\
     First couple dance with the couple on their Left, then they with the couple
-    on their left etc. around the ring.
+    on their Left etc. around the ring.
     / 8: Lady does the *Lady's Interlace* as in the *4-Hand Reel* while the Man
       mirrors her.
     / 4: All 4 *Circle Right* and set.
@@ -2654,7 +2654,7 @@ Roddy by Terry O'Neal.
 
   / 8: *Slipsides, 4 in Line, Hopbacks & Rocks.*
     / 2: Slipsides forward and to the Right with partner, then forward and to
-      the left with partner, meet the other couple, separate, & take hands 4 in
+      the Left with partner, meet the other couple, separate, & take hands 4 in
       line. Each couple is facing its original direction, the women in the
       center. You do not have your partner's hand.
     / 1: Hopbacks (2).
@@ -2967,7 +2967,7 @@ Count off as 1st or 2nd couples
 ], Reící Mhala
 
 A 40 bar reel for trio facing trio longways progressive.\
-Each man has 2 ladies both on his right.
+Each man has 2 ladies both on his Right.
 
 #bars[
   / 8: *Advance & Retire* twice.
@@ -3026,7 +3026,7 @@ Composed by Terry O'Neal in 1979
       Meanwhile 2nd couple sidestep to the middle facing in with the 1s between
       them. All 4 are in line across the set.
     / 8: Hey for 4 _(crosses the musical phrase)_. 1s stop just before passing
-      their partner's left shoulder. 1s are in the middle facing in, 2s are on
+      their partner's Left shoulder. 1s are in the middle facing in, 2s are on
       the ends also facing in where they started.
     / 4: All sidestep to the other couple's place and 2s half turn.
     / 16: Repeat, 2s lead, 1s do the half turn. Everyone is in place.
@@ -3610,7 +3610,7 @@ reversed; composed by Patrick Morris, 1995
 ], Plearaca Carol Roisín
 
 A $3 times 32$ bar reel for a man & 2 ladies facing a lady & 2 men. The lady on
-a man's right is his normal partner. Composed for Carol Goodman by Terry O'Neal.
+a man's Right is his normal partner. Composed for Carol Goodman by Terry O'Neal.
 
 #bars[
   / 32: Body: *Forward & Kiss, Angle-Saxon Hey & Celtic Cross, Fast Grand
@@ -3712,7 +3712,7 @@ An $8 times 32$ bar jig for a square 8 hand set.
   / 32: Body: *Crossover, Advance & Retire, Ring the Bells.*
 
   / 16: 4th Figure: *Thread the Needle.*
-    / 8: Make an 8-hand circle; 1st man drops his left hand and 4th lady leads
+    / 8: Make an 8-hand circle; 1st man drops his Left hand and 4th lady leads
       the rest of the set under the arch made by the 1st couple.
     / 8: 1st Man Threads the Needle under the arch made by 4th couple.
 
@@ -3772,18 +3772,18 @@ Frank, 1995.\
       elbow to place.
 
   / 8: *$1/2$ Turns.*
-    / 2: 1 & 2 do $1/2$ turn by right to trade places.
-    / 2: 2 & 3 do $1/2$ turn by right to trade places.
-    / 2: 3 & 1 do $1/2$ turn by right to trade places.
-    / 2: 2 & 3 do $1/2$ turn by right to trade places.
+    / 2: 1 & 2 do $1/2$ turn by Right to trade places.
+    / 2: 2 & 3 do $1/2$ turn by Right to trade places.
+    / 2: 3 & 1 do $1/2$ turn by Right to trade places.
+    / 2: 2 & 3 do $1/2$ turn by Right to trade places.
 
   OR (advanced version):
 
   / 8: *$1/2$ Turns to change places.*
-    / 2: 1 & 2 do $1/2$ turn by right to trade places.
-    / 2: 2 & 3 do $1/2$ turn by right to trade places.
+    / 2: 1 & 2 do $1/2$ turn by Right to trade places.
+    / 2: 2 & 3 do $1/2$ turn by Right to trade places.
     / 2: All set.
-    / 2: All cast right in place.
+    / 2: All cast Right in place.
 
   / 128: *Repeat* dance twice more from new positions.\
     (1 is now 2; 2 is now 3; 3 is now 1.)
@@ -3931,7 +3931,7 @@ A 32 bar reel, longways progressive for as many as will, couple facing couple.
 \~$3 1/2 times 32$ bar reel, longways progressive proper
 
 The Formation: About 8 men in a line face the same number of women per set. The
-left shoulder of 1st man is toward the music. Divide them into groups of 2
+Left shoulder of 1st man is toward the music. Divide them into groups of 2
 couples. Any single couple left over at the end dances as if it were 2 couples.
 
 #bars[
@@ -3939,7 +3939,7 @@ couples. Any single couple left over at the end dances as if it were 2 couples.
   / 8: *Right Hand Star & Left Hand Back* in each group of 2 couples.
   / 16: *Advance & Retire* twice, *Star Left, Star Right.*
   / 16 or 24: *Promenade.*\
-    Couples lead up to the top, cast off as a couple to the right at the top.
+    Couples lead up to the top, cast off as a couple to the Right at the top.
     Dance outside and down the set behind the ladies' line to the bottom and
     back up to place.
   / \~32: *Tonnai Thoraigh* (Dip & Dive, Waves).\
@@ -3973,8 +3973,8 @@ once.
 ]
 
 An $11 1/2 times 32$ bar reel for a square set of four trios. Each trio is a man
-with a lady on either side of him. The lady to his right is his "wife" and the
-lady to the left is his "mistress." Composed 30 October 1995 by the Starry
+with a lady on either side of him. The lady to his Right is his "wife" and the
+lady to the Left is his "mistress." Composed 30 October 1995 by the Starry
 Plough advanced class.
 
 #bars[
@@ -3993,13 +3993,13 @@ Plough advanced class.
     / 8: Turn the Ladies: Men turn their Wife by the Right, their Mistress by
       the Left, and their Wife again by the Right.
     / 16: Squares and Diamonds: Head trios turn to face the trios on their
-      right. Each set of six now does Squares and Diamonds as in the Fairy Reel.
+      Right. Each set of six now does Squares and Diamonds as in the Fairy Reel.
       The men must keep their Diamond small and tight!
     / 8: Arches: Each Trio, as in the Fairy Reel. Mistress leads.
 
   / 32: 1st Figure: *Advance & Retire* and *Around the House.*\
     Heads, then Sides. The hold for a trio Around the House is for all three to
-    hold Right hands on top, and all hold left hands below.
+    hold Right hands on top, and all hold Left hands below.
 
   / 56: Body: *Slipsides, Stars and Sevens, Turn the Ladies, Squares & Diamonds,
     Arches.*
@@ -4019,7 +4019,7 @@ Plough advanced class.
     Arches.*
 
   / 16: Closing: *Lead Around & Back.*\
-    Mistresses on the inside. Everyone drops hands and turns to their own right
+    Mistresses on the inside. Everyone drops hands and turns to their own Right
     to lead back.
 ]
 
