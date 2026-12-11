@@ -1475,7 +1475,7 @@ An $11 1/4 times 32$ bar reel for a square set of 4 couples.
   / 32: 1st Figure: *Advance & Retire* and *Around the House.*
   / 80: Body: *Slipsides, Chain Home, Side Across, Return Chain, Men Go Back to
     Back, Around the House.*
-  / 32: 2nd Figure: *Ladies Chain, Around the House.*
+  / 32: 2nd Figure: *Ladies' Chain, Around the House.*
   / 80: Body: *Slipsides, Chain Home, Side Across, Return Chain, Men Go Back to
     Back, Around the House.*
   / 40: Closing: *Bend the Ring & Circle, Lead Around* to place.
@@ -1902,7 +1902,7 @@ A $12 1/2 times 32$ bar Jig for a square 8 hand set.
   / 48: 2nd Figure: *Men's Chain, Fancy Men's Chain, Around the House.*
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Double
     Irish Hey.*
-  / 16: 3rd Figure: *Grand Ladies Chain, Grand Around the House.*
+  / 16: 3rd Figure: *Grand Ladies' Chain, Grand Around the House.*
   / 56: Body: *Slipsides, Skip Across, Swing Into Line, Set All Around, Double
     Irish Hey.*
   / 32: Closing: *Bend the Ring & Circle.*
@@ -2593,7 +2593,7 @@ An $8 times 32$ bar jig for a man between 2 ladies facing a lady between 2 men.
     Telescope & Shuttle, Grand Chain.*
 
   / 16: 2nd Figure: *Grand Ladies' Chain.*
-    / 8: Ladies Chain: Ladies Right Hands Across, pass 1 man and turn the next
+    / 8: Ladies' Chain: Ladies Right Hands Across, pass 1 man and turn the next
       one by the Left. Ladies all pass Right shoulder in the middle and turn
       partner by the Right.
     / 8: Around the House to place.
