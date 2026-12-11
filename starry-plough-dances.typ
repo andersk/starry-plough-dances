@@ -231,15 +231,15 @@ You do again the indicated number of bars but with the differences noted.
 
   #colbreak()
 
-  == 4-Hand dances in squares <shape:4-hand>
+  == 4-hand dances in squares <shape:4-hand>
 
   #dance-list[@shape:4-hand]
 
-  == 8-Hand dances in squares <shape:8-hand>
+  == 8-hand dances in squares <shape:8-hand>
 
   #dance-list[@shape:8-hand]
 
-  == 6-Hand dances <shape:6-hand>
+  == 6-hand dances <shape:6-hand>
 
   #dance-list[@shape:6-hand]
 
@@ -369,9 +369,9 @@ You do again the indicated number of bars but with the differences noted.
     side men with their corners, the head ladies.
   2. In a longways dance like the Haymaker's Jig, the second corners are the top
     lady and the bottom man.
-/ Set: The group of people dancing together, e.g., the four people in the 4-Hand
-  Reel, the eight people in the 8-Hand Jig, the line of men and the line of
-  women facing each other in the Haymaker's Jig.
+/ Set: The group of people dancing together, e.g., the four people in the
+  Four-Hand Reel, the eight people in the Eight-Hand Jig, the line of men and
+  the line of women facing each other in the Haymaker's Jig.
 
 == The formations of the dances
 
@@ -493,7 +493,7 @@ At the Starry Plough, those who can do 7s & 3s become intermediate dancers.
 
 == Intermediates
 
-Teach the 4-hand dances, especially The 4-Hand Reel and the Humors of Bandon.
+Teach the 4-hand dances, especially The Four-Hand Reel and the Humors of Bandon.
 Work on timing and precision in the figures. Work a lot on stepping. Teach
 "low-clean style" and discourage attempts at "high style" until their style is
 "clean". Teach people how to leap into 3s and how to cut into 7s with one foot
@@ -577,7 +577,7 @@ Here is how we count the sets at the Starry Plough:
     / 2: Dance backward to place.
 
   / 16: *#figure-def[Angle-Saxon Hey]:* (Yes, that is Angle and not Anglo.)
-    Stepping: 7s. 4 Hands, couple face couple. Invented by Terry O'Neal.
+    Stepping: 7s. 4 hands, couple face couple. Invented by Terry O'Neal.
     / 2: Sides with partner (on the side of the set). Men turn 45° Right, ladies
       turn 45° Left and
     / 2: Sides diagonally across the center, face to face and ladies barely
@@ -588,7 +588,7 @@ Here is how we count the sets at the Starry Plough:
       before the men. Ladies be quick.
     / 8: Repeat to place.
 
-  / 8: *#figure-def[Around the House]:* Stepping: 3s. 4 Hands, couple face
+  / 8: *#figure-def[Around the House]:* Stepping: 3s. 4 hands, couple face
     couple.\
     To swing while traveling around in a circle, often around one or several
     other couples; to swing with partner in a counter-clockwise circle or
@@ -596,7 +596,7 @@ Here is how we count the sets at the Starry Plough:
     Alternate stepping behind with the Right foot with leaping or reaching
     around your partner with the Left foot.
 
-  / 8 or 4: *$1/2$ Around the House:* Stepping: 3s. 4 Hands, couple face
+  / 8 or 4: *$1/2$ Around the House:* Stepping: 3s. 4 hands, couple face
     couple.\
     As above, but only a half-circle around the other couple to place or to
     progressed place.
@@ -607,7 +607,7 @@ Here is how we count the sets at the Starry Plough:
     / 8: Circle Right and then Left to place.
     / 16: Repeat, but Circle Left first.
 
-  / 16: *#figure-def[Celtic Cross]:* Stepping: 3s. 4 Hands, couple face couple.\
+  / 16: *#figure-def[Celtic Cross]:* Stepping: 3s. 4 hands, couple face couple.\
     Everybody dances to the center, passes Right shoulder with the other person
     of the same dancing gender, and turns 90° Right and then dances to the next
     corner to the Right and turns around to the Right to start in again. Ladies
@@ -621,7 +621,7 @@ Here is how we count the sets at the Starry Plough:
 
   / 16: *#figure-def[Diamond]:* Stepping: 7s & 3s. (Usually done as *Squares &
     Diamonds*)\
-    6 Hands, trio faces trio. The dancers on the outside of the trios form a
+    6 hands, trio faces trio. The dancers on the outside of the trios form a
     square. The diamond points are at the midpoint of each side of the square.
     The middles are already on a diamond point.
     / 4: Middles of the trios dance 7s to the next diamond point to their Right.
@@ -681,11 +681,11 @@ Here is how we count the sets at the Starry Plough:
     in the middle_. Pass Right shoulders twice in a row on the ends. Make wide
     loop on each end with a small loop in the middle.
 
-  / 8: *#figure-def[Irish Chain]:* Stepping: 3s. 4 Hands, couple face couple.\
+  / 8: *#figure-def[Irish Chain]:* Stepping: 3s. 4 hands, couple face couple.\
     This is like a "Grand Chain," but for only 2 couples. Start by giving Right
     hand to Partner; 2 bars per hand.
 
-  / 16: *#figure-def[Irish Square]:* Stepping: 7s & 3s. 4 Hands, couple face
+  / 16: *#figure-def[Irish Square]:* Stepping: 7s & 3s. 4 hands, couple face
     couple.
     / 2: Slipside (7s) to change places with partner.
     / 1: Set (3s).
@@ -695,7 +695,7 @@ Here is how we count the sets at the Starry Plough:
       men and Left for women; each dancer travels around the whole square back
       to home place).
 
-  / 8: *#figure-def[Ladies' Chain]:* Stepping: 3s. 4 Hands, couple face couple.
+  / 8: *#figure-def[Ladies' Chain]:* Stepping: 3s. 4 hands, couple face couple.
     / 2: Ladies change places by the Right hand.
     / 2: Turn opposite man by the Left.
     / 2: Pass the other lady by the Right shoulder.
@@ -703,17 +703,17 @@ Here is how we count the sets at the Starry Plough:
 
     This is usually followed by an Around the House for the active couples.
 
-  / 16: *#figure-def[Ladies' Interlace]:* Stepping: 3s. 8 hand square set.
+  / 16: *#figure-def[Ladies' Interlace]:* Stepping: 3s. 8-hand square set.
     / 8: Women dance in front of partner, behind and around the next man, behind
       partner, and into center.
     / 4: Right Hand Star $3/4$.
     / 4: Turn corner by the Left, partner by the Right.
 
-  / 8: *#figure-def[Lead Around]:* Stepping: 3s. 4 or 8 hand square set.\
+  / 8: *#figure-def[Lead Around]:* Stepping: 3s. 4- or 8-hand square set.\
     Take partner's near hand and dance counter-clockwise around the set to
     place. Men should be shoulder to shoulder in the center of the set.
 
-  / 16: *Lead Around & Back:* Stepping: 3s. 4 or 8 hand square set.
+  / 16: *Lead Around & Back:* Stepping: 3s. 4- or 8-hand square set.
     / 6: Take partner's near hand and dance counter-clockwise around the set to
       place. Men should be shoulder to shoulder in the center of the set.
     / 1: Drop partner's hand.
@@ -726,13 +726,13 @@ Here is how we count the sets at the Starry Plough:
 
   / 8: *#figure-def[Link Arms]:* see *Uillinn in Uillinn*
 
-  / 8: *#figure-def[Men's Chain]:* Stepping: 3s. 4 Hands, couple face couple.
+  / 8: *#figure-def[Men's Chain]:* Stepping: 3s. 4 hands, couple face couple.
     / 4: Men dance forward to and turn opposite lady by the Right.
     / 4: Men pass Left shoulders to home and turn partner by the Left.
 
     This is usually followed by an Around the House for the active couples.
 
-  / 8: *#figure-def[Men Go Back to Back]:* Stepping: 7s & 3s. 4 Hands, couple
+  / 8: *#figure-def[Men Go Back to Back]:* Stepping: 7s & 3s. 4 hands, couple
     face couple.
     / 2: _ALL_ dancers do 7s to their own Left: Men, holding their partner's
       Right hand, pass the other man back to back and take the Left hand of the
@@ -742,13 +742,13 @@ Here is how we count the sets at the Starry Plough:
     / 4: Men turn the other lady by the Left then turn partner by the Right to
       place. 2 bars each.
 
-  / 16: *#figure-def[Men's Interlace]:* Stepping: 3s. 8 hand square set.
+  / 16: *#figure-def[Men's Interlace]:* Stepping: 3s. 8-hand square set.
     / 8: Men dance in front of partner, behind and around the next lady, behind
       partner, and into center.
     / 4: Left Hand Star $3/4$ around the square.
     / 4: Turn corner by the Right, partner by the Left.
 
-  / 8: *#figure-def[Quick Square]:* Stepping: 7s. 4 Hands, couple face couple.\
+  / 8: *#figure-def[Quick Square]:* Stepping: 7s. 4 hands, couple face couple.\
     Irish Square without setting. Invented by Terry O'Neal.
 
     / 2: Slipside with partner and then turn 90° to
@@ -778,7 +778,7 @@ Here is how we count the sets at the Starry Plough:
 
     OR: 3s around circle for 3 bars, turn on 4th bar and repeat to place.
 
-  / 8: *#figure-def[Scots Chain]:* Stepping: 3s. 4 Hands, couple face couple.\
+  / 8: *#figure-def[Scots Chain]:* Stepping: 3s. 4 hands, couple face couple.\
     This is like a "Grand Chain," but for only 2 couples. Start by giving Right
     hand to opposite and Left to partner. 2 bars per hand. Continue till home.
     Take or give a courtesy turn at home.
@@ -819,7 +819,7 @@ Here is how we count the sets at the Starry Plough:
     *Irish Square* and the middles do the *Diamonds*.
 
   / 8: *#figure-def(name: "Star or Hands Across")[Star]* or *Hands Across:*
-    Stepping: 3s. 4 Hands, couple face couple.
+    Stepping: 3s. 4 hands, couple face couple.
     / 3: Dancers take diagonally opposite's hand and dance around the center of
       the set. Drop hands at end.
     / 1: Turn around by first facing into the center.
@@ -827,7 +827,7 @@ Here is how we count the sets at the Starry Plough:
       set. Drop hands at end.
     / 1: Dance to place.
 
-  / 8: *#figure-def[Star--Pull Through]:* Stepping: 3s & 7s. 4 Hands, couple
+  / 8: *#figure-def[Star--Pull Through]:* Stepping: 3s & 7s. 4 hands, couple
     face couple. Invented by Terry O'Neal.
     / 2: Star by the Right hand exactly $1/2$ the way around the set. Stepping:
       3s.
@@ -847,7 +847,7 @@ Here is how we count the sets at the Starry Plough:
     / 4: Lines of men face lines of ladies and all Rise & Grind twice.
     / 4: Swing partner to reform Square Set in home place.
 
-  / 8: *#figure-def[Telescope]:* Stepping: 7s & 3s. 4 Hands, couple face couple.
+  / 8: *#figure-def[Telescope]:* Stepping: 7s & 3s. 4 hands, couple face couple.
     / 2: 1st couple face each other, take Right hands, and dance 7s down between
       the 2nd couple. Meanwhile: 2nd couple face each other, and dance 7s up the
       outside.
@@ -855,7 +855,7 @@ Here is how we count the sets at the Starry Plough:
       Right hand.
     / 4: Repeat to place. 2nd couple leads down the middle.
 
-  / 8: *#figure-def[Telescope-Star]:* Stepping: 7s & 3s. 4 Hands, couple face
+  / 8: *#figure-def[Telescope-Star]:* Stepping: 7s & 3s. 4 hands, couple face
     couple. Invented by Terry O'Neal.
     / 2: 1st couple leads a $1/2$ telescope.
     / 2: Star Right $1/2$ way around the set to your partner's home.
@@ -1394,7 +1394,7 @@ A $12 3/4 times 32$ bar jig for a square set of 4 couples.
     / 8: *Lead Around* to place.
 ]
 
-== Caller's notes for The Eight-hand Jig
+== Caller's notes for The Eight-Hand Jig
 
 #block(breakable: false, bars[
   / 16: Opening: *Lead Around & Back.*
@@ -1830,7 +1830,7 @@ Redevised by Terry O'Neal
   @time:jig @shape:8-hand @source:other
 ], Port Ghleann Beithe
 
-A $12 1/2 times 32$ bar Jig for a square 8 hand set.
+A $12 1/2 times 32$ bar Jig for a square 8-hand set.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -2114,7 +2114,7 @@ couples lead.
   @time:reel @shape:8-hand @source:arf @source:ifd
 ]
 
-A $17 1/4 times 32$ Bar Reel for a square 8 hand set.
+A $17 1/4 times 32$ Bar Reel for a square 8-hand set.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -2187,7 +2187,7 @@ A $17 1/4 times 32$ Bar Reel for a square 8 hand set.
 
 = The #dance-def[Humors of Bandon][
   @time:jig @shape:4-hand @source:ifd @source:rne
-] (The Four Hand Jig), Plearaca Bandon
+] (The Four-Hand Jig), Plearaca Bandon
 
 An $8 1/2 times 32$ bar jig for 2 couples.
 
@@ -2311,7 +2311,7 @@ Bow to your friends, compliment the band, and kiss the composer.
   @time:reel @shape:4-hand @source:new @composer:terry
 ], Plearaca na Jocelyn Bronnwyn
 
-A $6 times 32$ bar 4 hand reel. Composed April 1982 for Jocelyn Bronnwyn
+A $6 times 32$ bar 4-hand reel. Composed April 1982 for Jocelyn Bronnwyn
 Reynolds by Terry O'Neal.
 
 #bars[
@@ -2377,7 +2377,7 @@ Bow to your friends, compliment the band, and kiss the composer.
   @time:jig @shape:4-hand @source:new @composer:terry
 ]
 
-A $9 1/2 times 32$ bar 4 hand jig. Composed in 1983 for Jocelyn Bronnwyn
+A $9 1/2 times 32$ bar 4-hand jig. Composed in 1983 for Jocelyn Bronnwyn
 Reynolds.
 
 #bars[
@@ -2582,7 +2582,7 @@ An $8 times 32$ bar jig for a man between 2 ladies facing a lady between 2 men.
       through the other middle's place, and turn Left to start a Left shoulder
       Hey. The outside dancers cast inward to start Hey. All finish in place.
     / 24: Rings for 3 on your own side:
-      / 8: 3-Hand Rings to the Right then to the Left and put the dancer on the
+      / 8: 3-hand Rings to the Right then to the Left and put the dancer on the
         middle's Right through the arch into the other ring.
       / 8: Repeat, but start Left and again put the dancer on the middle's Right
         through the arch.
@@ -2679,7 +2679,7 @@ Roddy by Terry O'Neal.
   @time:reel @shape:8-hand @source:arf
 ]
 
-An $11 1/4 times 32$ Bar Reel for a square 8 hand set.
+An $11 1/4 times 32$ Bar Reel for a square 8-hand set.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -3036,9 +3036,9 @@ Composed by Terry O'Neal in 1979
 
   / 64: 2nd Figure: *Heys for 3* and *Rings & Arches.*
     / 8: 2nd couple casts inward and 1st lady gives Left shoulder to 2nd lady to
-      start Hey. 1st man does solo as in 4-Hand Reel (2nd lady casts Left; 2nd
-      man Right).
-    / 16: Rings & Arches as in the 4-Hand Reel.
+      start Hey. 1st man does solo as in the Four-Hand Reel (2nd lady casts
+      Left; 2nd man Right).
+    / 16: Rings & Arches as in the Four-Hand Reel.
     / 8: $1/2$ Around the House to place.
     / 32: Repeat, 2nd lady lead.
 
@@ -3666,7 +3666,7 @@ a man's Right is his normal partner. Composed for Carol Goodman by Terry O'Neal.
   @time:jig @shape:8-hand @source:arf @source:ifd
 ], Aoibhneas na Bealtaine
 
-An $8 times 32$ bar jig for a square 8 hand set.
+An $8 times 32$ bar jig for a square 8-hand set.
 
 #bars[
   / 16: Opening: *Rings.* Left, Right, Right, Left.
