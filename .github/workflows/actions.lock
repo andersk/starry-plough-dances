@@ -3,13 +3,15 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/autofix.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'autofix-ci/action@v1.3.4'
+        - 'typstyle-rs/typstyle-action@v1.0.1'
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.0'
-        - 'stefanzweifel/git-auto-commit-action@v7.3.1'
         - 'typst-community/setup-typst@v5.3.3'
-        - 'typstyle-rs/typstyle-action@v1.0.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -33,11 +35,11 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
-    'stefanzweifel/git-auto-commit-action@v7.3.1':
-        ref: 'v7.3.1'
-        commit: 'sha1-ba8f12b1ba51822476f48735ae8e6308bd9f8be6'
-        owner_id: 1080923
-        repo_id: 191163758
+    'autofix-ci/action@v1.3.4':
+        ref: 'v1.3.4'
+        commit: 'sha1-c5b2d67aa2274e7b5a18224e8171550871fc7e4a'
+        owner_id: 114818642
+        repo_id: 544055925
     'typst-community/setup-typst@v5.3.3':
         ref: 'v5.3.3'
         commit: 'sha1-fbac17edf51dfb2f55acc53e0519c58fc4c9f597'

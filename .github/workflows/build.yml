@@ -6,7 +6,7 @@ on:
   pull_request:
 
 concurrency:
-  group: "${{ github.workflow }}-${{ github.head_ref || github.run_id }}"
+  group: "${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}"
   cancel-in-progress: true
 
 permissions: {}
@@ -14,21 +14,10 @@ permissions: {}
 jobs:
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v7.0.1
         with:
-          ref: ${{ github.head_ref }}
-          persist-credentials: true
-      - uses: typstyle-rs/typstyle-action@v1.0.1
-        with:
-          opts: |
-            --inplace
-            --wrap-text
-      - uses: stefanzweifel/git-auto-commit-action@v7.3.1
-        with:
-          commit_message: "Reformat with typstyle"
+          persist-credentials: false
       - uses: typst-community/setup-typst@v5.3.3
         with:
           typst-version: ^0.15.1

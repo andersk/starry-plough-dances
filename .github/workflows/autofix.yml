@@ -1,0 +1,26 @@
+name: autofix.ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: "${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}"
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  autofix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: typstyle-rs/typstyle-action@v1.0.1
+        with:
+          opts: |
+            --inplace
+            --wrap-text
+      - uses: autofix-ci/action@v1.3.4
