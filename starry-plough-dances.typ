@@ -1737,7 +1737,7 @@ Traditional version
     / 2: Reform and Circle Right.
     / 2: Outer 2 make an arch and the Middle go under.
     / 2: Reform and Circle Left.
-    / 2: Reform the line, (the outer 2 are switched).
+    / 2: Reform the line (the outer 2 are switched).
 
   (Repeat whole dance as desired)
 
