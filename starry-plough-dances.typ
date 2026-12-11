@@ -972,7 +972,7 @@ Composed 1980 by Terry O'Neal.
   @shape:8-hand @source:new @composer:terry
 ]
 
-Polkas and reels; 8-hand square sets, composed by Terry O'Neal.
+Polkas and reels; 8-hand square sets. Composed by Terry O'Neal.
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -1543,7 +1543,7 @@ will.
   @time:reel @shape:other @source:new
 ]
 
-An $8 1/4 times 32$ bar reel for two men facing three women composed by Erica
+An $8 1/4 times 32$ bar reel for two men facing three women. Composed by Erica
 Lynn Frank, 1995.
 
 #bars[
@@ -2252,7 +2252,7 @@ An $8 1/2 times 32$ bar jig for 2 couples.
   @time:reel @shape:4-hand @source:new @composer:terry
 ], Plearaca na Láinihe Iarann
 
-A $3 times 32$ bar 4-hand reel composed in 1981 for Simon Spaulding by Terry
+A $3 times 32$ bar 4-hand reel. Composed in 1981 for Simon Spaulding by Terry
 O'Neal.
 
 #bars[
@@ -2311,8 +2311,8 @@ Bow to your friends, compliment the band, and kiss the composer.
   @time:reel @shape:4-hand @source:new @composer:terry
 ], Plearaca na Jocelyn Bronnwyn
 
-A $6 times 32$ bar 4 hand reel composed April 1982 for Jocelyn Bronnwyn Reynolds
-by Terry O'Neal.
+A $6 times 32$ bar 4 hand reel. Composed April 1982 for Jocelyn Bronnwyn
+Reynolds by Terry O'Neal.
 
 #bars[
   / 8: Opening: *Forward & Kiss.*
@@ -2377,7 +2377,7 @@ Bow to your friends, compliment the band, and kiss the composer.
   @time:jig @shape:4-hand @source:new @composer:terry
 ]
 
-A $9 1/2 times 32$ bar 4 hand jig, composed in 1983 for Jocelyn Bronnwyn
+A $9 1/2 times 32$ bar 4 hand jig. Composed in 1983 for Jocelyn Bronnwyn
 Reynolds.
 
 #bars[
@@ -3242,8 +3242,8 @@ Teach the Star--Pull Through first.
 
 A $10 1/2 times 32$ bar reel for 4 ladies & 3 men; arranged as two couples
 (called heads & seconds) facing each other, and a trio (wmw) between them facing
-the head couple composed by Erica Lynn Frank, 1995. For brevity, the lady on the
-man's Right is his "wife" and the lady on the man's Left is his "mistress."
+the head couple. Composed by Erica Lynn Frank, 1995. For brevity, the lady on
+the man's Right is his "wife" and the lady on the man's Left is his "mistress."
 
 #bars[
   / 8: Opening: *Advance & Retire with Sidestep.*
@@ -3546,7 +3546,7 @@ Trios are a man with a lady on each side.
 ]
 
 A $4 3/4 times 32$ bar reel for three couples, men facing women but centers
-reversed; composed by Patrick Morris, 1995
+reversed. Composed by Patrick Morris, 1995.
 
 #figure[
   m-w-m\
@@ -3743,7 +3743,7 @@ An $8 times 32$ bar jig for a square 8 hand set.
   @time:reel @shape:other @source:new
 ]
 
-A $2 times 32$ bar reel for 3 arranged in a triangle composed by Erica Lynn
+A $2 times 32$ bar reel for 3 arranged in a triangle. Composed by Erica Lynn
 Frank, 1995.\
 (Done three times)
 
