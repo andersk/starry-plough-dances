@@ -290,7 +290,7 @@ You do again the indicated number of bars but with the differences noted.
 
 = Bibliography
 
-1. #underline[Rinnce na Eirann. National Dances of Ireland]. Collected by J. M.
+1. #underline[Rinnce na Eirann: National Dances of Ireland]. Collected by J. M.
   Lang and edited and described by Elizabeth Burchenal. Published by A. S.
   Barnes, New York, 1924.
 <source:rne>
@@ -1118,9 +1118,9 @@ Composed November 1988 for Karin Coulon by Terry O'Neal.
 
 Steps: Hopbacks & Rocks as in "Siamsa Beirte" and either a plain schottische
 step or an elaborate hornpipe step to move on. One simple schottische step is:
-step-step-step-hop etc. (Count it as "1,2,3,4"). The elaborate Hornpipe step
+step-step-step-hop etc. (Count it as "1,2,3,4".) The elaborate Hornpipe step
 "tips" into the steps of the schottische step, e.g.,
-tap-step-tap-step---tap-step-hop. (Count it as "&1,&2,&3,4"). Trebles and other
+tap-step-tap-step---tap-step-hop. (Count it as "&1,&2,&3,4".) Trebles and other
 ornaments can be added ad libitum. If the dancers fall behind the music, replace
 the hopbacks & rocks with the moving step done in place.
 
@@ -1339,7 +1339,7 @@ Another version:
 
 A $12 3/4 times 32$ bar jig for a square set of 4 couples.
 
-(First make people aware of their partner, corner, contra-corner, and opposite).
+(First make people aware of their partner, corner, contra-corner, and opposite.)
 
 #bars[
   / 16: Opening: *Lead Around & Back.*
@@ -3176,7 +3176,7 @@ Teach the Star--Pull Through first.
     / 16: See Saw.
 
   / 64: 1st Figure: *Slipsides Across Center* and *Around the House.*\
-    (Somewhat like a Pull Through but without hands).
+    (Somewhat like a Pull Through but without hands.)
     / 8: Heads slipsides across center and turn opposite: 7s & 3s.
       / 2: Heads turn $1/4$ Left putting their Right shoulders into the center,
         and Slipside diagonally across the set passing back-to-back in the
@@ -3266,7 +3266,7 @@ the man's Right is his "wife" and the lady on the man's Left is his "mistress."
       raises both hands to make arches with outer men, who Circle Left (using
       3s) _all the way around_ the ladies.
     / 16: Thread the Needle: Center man takes his wife with his Right, & second
-      lady with his Left—set forms a circle open between his mistress & head
+      lady with his Left---set forms a circle open between his mistress & head
       lady. Head couple makes an arch, and mistress leads all through & to
       place, then mistress & second man make arch, and head lady leads all
       through. On last 2 bars, everyone goes back to place.
