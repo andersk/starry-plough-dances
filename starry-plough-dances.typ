@@ -301,8 +301,8 @@ You do again the indicated number of bars but with the differences noted.
 3. #underline[Ar Rinncidhe Fóirne]. 3 volumes of "Official Handbooks" of the
   Coimisiún le Rincí Gaelacha. Mine were published between 1967 and 1971.
 <source:arf>
-4. #underline[A handbook of Irish Dances]. By J. G. O'Keefe and Art O'Brien.
-  Published by M. H. Gill & son Ltd., Dublin, circa 1904
+4. #underline[A Handbook of Irish Dances]. By J. G. O'Keefe and Art O'Brien.
+  Published by M. H. Gill & son Ltd., Dublin, circa 1904.
 <source:hid>
 5. Newly composed by various people.
 <source:new>
@@ -1118,7 +1118,7 @@ Composed November 1988 for Karin Coulon by Terry O'Neal.
 
 Steps: Hopbacks & Rocks as in "Siamsa Beirte" and either a plain schottische
 step or an elaborate hornpipe step to move on. One simple schottische step is:
-Step-step-step-hop etc. (Count it as "1,2,3,4"). The elaborate Hornpipe step
+step-step-step-hop etc. (Count it as "1,2,3,4"). The elaborate Hornpipe step
 "tips" into the steps of the schottische step, e.g.,
 tap-step-tap-step---tap-step-hop. (Count it as "&1,&2,&3,4"). Trebles and other
 ornaments can be added ad libitum. If the dancers fall behind the music, replace
@@ -2645,7 +2645,7 @@ Roddy by Terry O'Neal.
   / 8: *Slipsides* and *Turn by the Left with Partner.*
     / 4: With partner, Slipsides Right, Left, Right, Left.
     / 4: On the last beat of the last sides, men cast Left & turn partner by the
-      Left. This is done hopping (Step-Hop, Step-Hop). End figure facing your
+      Left. This is done hopping (step-hop, step-hop). End figure facing your
       partner.
 
   / 8: *Slipsides* and *Turn by the Right with Opposite.*
