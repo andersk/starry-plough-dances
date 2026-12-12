@@ -291,7 +291,7 @@ You do again the indicated number of bars but with the differences noted.
 = Bibliography
 
 1. #underline[Rinnce na Eirann. National Dances of Ireland]. Collected by J. M.
-  Laing and edited and described by Elizabeth Burchenal. Published by A. S.
+  Lang and edited and described by Elizabeth Burchenal. Published by A. S.
   Barnes, New York, 1924.
 <source:rne>
 2. #underline[The Irish Folk Dance Book], books one and two. Written and edited
