@@ -73,16 +73,16 @@
 
 #let bars(it) = {
   show terms: it => {
-    let beats-width = measure([(99)] + terms.separator + sym.zws).width
+    let bars-width = measure([(99)] + terms.separator + sym.zws).width
     list(
       tight: it.tight,
       marker: [],
       indent: it.indent,
-      body-indent: beats-width,
+      body-indent: bars-width,
       spacing: it.spacing,
       ..it.children.map(item => {
         let term = [(#item.term)] + terms.separator
-        h(calc.max(-beats-width, -measure(term + sym.zws).width))
+        h(calc.max(-bars-width, -measure(term + sym.zws).width))
         term
         item.description
       }),
